@@ -21,3 +21,4 @@ frontend/test-results/
 frontend/playwright-report/
 # Local, organisation-owned policy and approval records
 /policies/
+/ai_interaction_log/

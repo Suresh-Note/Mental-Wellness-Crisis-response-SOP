@@ -123,7 +123,6 @@ mental-wellness-sop/
 |-- evaluation/           Expected results and evaluation command
 |-- tests/                Automated checks
 |-- docs/                 Operator manual, developer manual, and design choices
-|-- ai_interaction_log/   AI disclosure and conversation transcripts
 |-- outputs/              Generated report bundles
 |-- requirements.txt      Python dependencies
 |-- pyproject.toml        Packaging and CLI configuration
@@ -221,4 +220,5 @@ To repeat the six runs with the configured Groq key and write a new comparison:
 - [Operator manual](docs/operator_manual.md)
 - [Developer manual](docs/developer_manual.md)
 - [Design decisions](docs/design_decisions.md)
-- [AI disclosure and transcripts](ai_interaction_log/shareable_links.md)
+
+OpenAI Codex assisted with development. The AI interaction log and transcripts are maintained separately.
