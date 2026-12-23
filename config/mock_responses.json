@@ -1,0 +1,24 @@
+{
+  "Applicability": {
+    "queries": [
+      "discharge planning applicability",
+      "discharge planning all discharges mental health establishment"
+    ],
+    "citation": "MHCA-98-3",
+    "related_citation": "MHCA-98-2",
+    "supported_reason": "The cited provision covers all discharges from a mental health establishment, including the fictional discharge.",
+    "rejected_reason": "The cited passage does not establish which discharges require planning."
+  },
+  "Plan contents": {
+    "queries": ["treatment services provided", "discharge planning treatment services"],
+    "citation": "MHCA-98-2",
+    "supported_reason": "The excerpt describes the plan contents.",
+    "rejected_reason": "No cited excerpt describes the plan contents."
+  },
+  "Sharing with receiving professionals": {
+    "queries": ["confidentiality release information professionals", "information enable care treatment professionals"],
+    "citation": "MHCA-23-2B",
+    "supported_reason": "The cited clause identifies the recipients and the purpose of this disclosure exception.",
+    "rejected_reason": "No cited excerpt identifies the recipients and purpose of the care-related disclosure exception."
+  }
+}

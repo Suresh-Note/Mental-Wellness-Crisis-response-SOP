@@ -1,0 +1,282 @@
+PS C:\Users\[local-user]\Downloads\mental-wellness-sop> python -m venv .venv
+PS C:\Users\[local-user]\Downloads\mental-wellness-sop> .\.venv\Scripts\Activate.ps1
+(.venv) PS C^CUsers\[local-user]\Do
+(.venv) PS C:\Users\[local-user]\Downloads\mental-wellness-sop> 
+ *  History restored 
+
+PS C:\Users\[local-user]\Downloads\mental-wellness-sop> .\.venv\Scripts\Activate.ps1
+(.venv) PS C:\Users\[local-user]\Downloads\mental-wellness-sop> python -m pip install --upgrade pip
+Requirement already satisfied: pip in c:\users\[local-user]\downloads\mental-wellness-sop\.venv\lib\site-packages (25.2)
+Collecting pip
+  Downloading pip-26.3.1-py3-none-any.whl.metadata (4.6 kB)
+Downloading pip-26.3.1-py3-none-any.whl (2.0 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.0/2.0 MB 255.7 kB/s  0:00:06
+Installing collected packages: pip
+  Attempting uninstall: pip
+    Found existing installation: pip 25.2
+    Uninstalling pip-25.2:
+      Successfully uninstalled pip-25.2
+Successfully installed pip-26.3.1
+(.venv) PS C:\Users\[local-user]\Downloads\mental-wellness-sop> python -m pip install -r requirements.txt
+Collecting groq==1.7.0 (from -r requirements.txt (line 1))
+  Downloading groq-1.7.0-py3-none-any.whl.metadata (16 kB)
+Collecting python-dotenv==1.2.4 (from -r requirements.txt (line 2))
+  Downloading python_dotenv-1.2.4-py3-none-any.whl.metadata (29 kB)
+Collecting pydantic==2.14.4 (from -r requirements.txt (line 3))
+  Using cached pydantic-2.14.4-py3-none-any.whl.metadata (143 kB)
+Collecting pytest==9.2.0 (from -r requirements.txt (line 4))
+  Downloading pytest-9.2.0-py3-none-any.whl.metadata (7.9 kB)
+Collecting anyio<5,>=3.5.0 (from groq==1.7.0->-r requirements.txt (line 1))
+  Using cached anyio-4.16.0-py3-none-any.whl.metadata (4.7 kB)
+Collecting distro<2,>=1.7.0 (from groq==1.7.0->-r requirements.txt (line 1))
+  Using cached distro-1.9.0-py3-none-any.whl.metadata (6.8 kB)
+Collecting httpx<1,>=0.23.0 (from groq==1.7.0->-r requirements.txt (line 1))
+  Downloading httpx-0.29.0-py3-none-any.whl.metadata (7.1 kB)
+Collecting sniffio (from groq==1.7.0->-r requirements.txt (line 1))
+  Using cached sniffio-1.3.1-py3-none-any.whl.metadata (3.9 kB)
+Collecting typing-extensions<5,>=4.14 (from groq==1.7.0->-r requirements.txt (line 1))
+  Using cached typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+Collecting annotated-types>=0.6.0 (from pydantic==2.14.4->-r requirements.txt (line 3))
+  Using cached annotated_types-0.8.0-py3-none-any.whl.metadata (15 kB)
+Collecting pydantic-core==2.50.5 (from pydantic==2.14.4->-r requirements.txt (line 3))
+  Using cached pydantic_core-2.50.5-cp313-cp313-win_amd64.whl.metadata (6.7 kB)
+Collecting typing-inspection>=0.4.4 (from pydantic==2.14.4->-r requirements.txt (line 3))
+  Using cached typing_inspection-0.4.5-py3-none-any.whl.metadata (2.6 kB)
+Collecting colorama>=0.4 (from pytest==9.2.0->-r requirements.txt (line 4))
+  Downloading colorama-0.4.6-py2.py3-none-any.whl.metadata (17 kB)
+Collecting iniconfig>=2 (from pytest==9.2.0->-r requirements.txt (line 4))
+  Downloading iniconfig-2.3.1-py3-none-any.whl.metadata (2.8 kB)
+Collecting packaging>=24 (from pytest==9.2.0->-r requirements.txt (line 4))
+  Using cached packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+Collecting pluggy<2,>=1.6 (from pytest==9.2.0->-r requirements.txt (line 4))
+  Downloading pluggy-1.7.0-py3-none-any.whl.metadata (5.0 kB)
+Collecting pygments>=2.15 (from pytest==9.2.0->-r requirements.txt (line 4))
+  Downloading pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+Collecting idna>=2.8 (from anyio<5,>=3.5.0->groq==1.7.0->-r requirements.txt (line 1))
+  Downloading idna-3.22-py3-none-any.whl.metadata (7.2 kB)
+Collecting certifi (from httpx<1,>=0.23.0->groq==1.7.0->-r requirements.txt (line 1))
+  Using cached certifi-2026.11.20-py3-none-any.whl.metadata (2.5 kB)
+Collecting httpcore==1.* (from httpx<1,>=0.23.0->groq==1.7.0->-r requirements.txt (line 1))
+  Downloading httpcore-1.0.9-py3-none-any.whl.metadata (21 kB)
+Collecting h11>=0.16 (from httpcore==1.*->httpx<1,>=0.23.0->groq==1.7.0->-r requirements.txt (line 1))
+  Using cached h11-0.16.0-py3-none-any.whl.metadata (8.3 kB)
+Downloading groq-1.7.0-py3-none-any.whl (143 kB)
+Using cached pydantic-2.14.4-py3-none-any.whl (494 kB)
+Downloading python_dotenv-1.2.4-py3-none-any.whl (23 kB)
+Downloading pytest-9.2.0-py3-none-any.whl (411 kB)
+Using cached pydantic_core-2.50.5-cp313-cp313-win_amd64.whl (2.3 MB)
+Using cached anyio-4.16.0-py3-none-any.whl (134 kB)
+Using cached distro-1.9.0-py3-none-any.whl (20 kB)
+Downloading httpx-0.29.0-py3-none-any.whl (73 kB)
+Downloading httpcore-1.0.9-py3-none-any.whl (78 kB)
+Downloading pluggy-1.7.0-py3-none-any.whl (27 kB)
+Using cached typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+Using cached annotated_types-0.8.0-py3-none-any.whl (13 kB)
+Downloading colorama-0.4.6-py2.py3-none-any.whl (25 kB)
+Using cached h11-0.16.0-py3-none-any.whl (37 kB)
+Downloading idna-3.22-py3-none-any.whl (70 kB)
+Downloading iniconfig-2.3.1-py3-none-any.whl (7.6 kB)
+Using cached packaging-26.4-py3-none-any.whl (140 kB)
+Downloading pygments-2.21.0-py3-none-any.whl (1.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 118.8 kB/s  0:00:09
+Using cached typing_inspection-0.4.5-py3-none-any.whl (14 kB)
+Using cached certifi-2026.11.20-py3-none-any.whl (127 kB)
+Using cached sniffio-1.3.1-py3-none-any.whl (10 kB)
+Installing collected packages: typing-extensions, sniffio, python-dotenv, pygments, pluggy, packaging, iniconfig, idna, h11, distro, colorama, certifi, annotated-types, typing-inspection, pytest, pydantic-core, httpcore, anyio, pydantic, httpx, groq
+Successfully installed annotated-types-0.8.0 anyio-4.16.0 certifi-2026.11.20 colorama-0.4.6 distro-1.9.0 groq-1.7.0 h11-0.16.0 httpcore-1.0.9 httpx-0.29.0 idna-3.22 iniconfig-2.3.1 packaging-26.4 pluggy-1.7.0 pydantic-2.14.4 pydantic-core-2.50.5 pygments-2.21.0 pytest-9.2.0 python-dotenv-1.2.4 sniffio-1.3.1 typing-extensions-4.16.0 typing-inspection-0.4.5
+(.venv) PS C:\Users\[local-user]\Downloads\mental-wellness-sop> python -m sop_pipeline --provider mock --case retry_recovery
+supported C:\Users\[local-user]\Downloads\mental-wellness-sop\outputs\retry_recovery-98cccdcc4da0
+(.venv) PS C:\Users\[local-user]\Downloads\mental-wellness-sop> $run = Get-ChildItem .\outputs -Directory -Filter 'retry_recovery-*' | Sort-Object LastWriteTime -Descending | Select-Object -First 1
+(.venv) PS C:\Users\[local-user]\Downloads\mental-wellness-sop> Get-Content (Join-Path $run.FullName 'evidence_report.md')
+# Evidence report
+
+Does discharge planning apply to this discharge from a mental health establishment?
+
+## Attempt 1
+
+Query: treatment services provided
+
+- MHCA-98-2 | MHCA2017 | Section 98(2), Discharge planning, closing clause | ensure that a plan is developed as to how treatment or services shall be provided to the person with mental illness.
+
+Draft: ensure that a plan is developed as to how treatment or services shall be provided to the person with mental illness.
+Citation: MHCA-98-2
+Accepted: False
+Reason: The excerpt describes what the plan covers. It does not establish which discharges require planning.
+
+## Attempt 2
+
+Query: discharge planning all discharges mental health establishment
+
+- MHCA-98-3 | MHCA2017 | Section 98(3), Discharge planning | The discharge planning under this section shall apply to all discharges from a mental health establishment.
+- MHCA-98-2 | MHCA2017 | Section 98(2), Discharge planning, closing clause | ensure that a plan is developed as to how treatment or services shall be provided to the person with mental illness.
+
+Draft: The discharge planning under this section shall apply to all discharges from a mental health establishment.
+Citation: MHCA-98-3
+Accepted: True
+Reason: The cited provision covers all discharges from a mental health establishment, including the fictional discharge.
+(.venv) PS C:\Users\[local-user]\Downloads\mental-wellness-sop> Get-Content (Join-Path $run.FullName 'sop_manual.md')Get-Content sop_pipeline\workflow.py
+Get-Content : A positional parameter cannot be found that accepts argument 'Get-Content'.
+At line:1 char:1
++ Get-Content (Join-Path $run.FullName 'sop_manual.md')Get-Content sop_ ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (:) [Get-Content], ParameterBindingException
+    + FullyQualifiedErrorId : PositionalParameterNotFound,Microsoft.PowerShell.Commands.GetConte 
+   ntCommand
+ 
+(.venv) PS C:\Users\[local-user]\Downloads\mental-wellness-sop> Get-Content sop_pipeline\agents\evidence.py
+from ..models import Query
+
+def choose_query(provider, context):
+    return Query.model_validate(provider.decide("evidence", context, Query)).query
+(.venv) PS C:\Users\[local-user]\Downloads\mental-wellness-sop> Get-Content sop_pipeline\agents\writer.py
+
+from ..models import Draft
+
+def draft(provider, context):
+    return Draft.model_validate(provider.decide("draft", context, Draft))
+(.venv) PS C:\Users\[local-user]\Downloads\mental-wellness-sop> Get-Content sop_pipeline\agents\reviewer.py
+from ..models import Review
+
+def review(provider, context):
+    return Review.model_validate(provider.decide("review", context, Review))
+(.venv) PS C:\Users\[local-user]\Downloads\mental-wellness-sop> Get-Content demo\mock_responses.json
+{
+  "queries": [
+    "discharge planning applicability",
+    "discharge planning all discharges mental health establishment"
+  ],
+  "supported": {
+    "draft": {
+      "citation": "MHCA-98-3"
+    },
+    "review": {
+      "supported": true,
+      "reason": "The cited provision covers all discharges from a mental health establishment, including the fictional discharge."
+    }
+  },
+  "missing_evidence": {
+    "draft": {
+      "citation": "MHCA-98-2"
+    },
+    "review": {
+      "supported": false,
+      "reason": "The excerpt describes what the plan covers. It does not establish which discharges require planning."
+    }
+  }
+}
+(.venv) PS C:\Users\[local-user]\Downloads\mental-wellness-sop> Get-Content sop_pipeline\workflow.py
+"""Load a demo, coordinate the three agents, and enforce the retry budget."""
+
+import json
+import sysconfig
+from pathlib import Path
+
+from .agents import evidence, reviewer, writer
+from .models import Passage, Source
+from .providers.base import Provider
+from .retrieval import search
+from .validation import index_unique, validate_corpus
+
+DEMO_CASES = ("supported", "missing_evidence", "retry_recovery")
+
+ROOT = Path(__file__).resolve().parents[1]
+if not (ROOT / "data/sources/passages.jsonl").is_file():
+    ROOT = Path(sysconfig.get_path("data")) / "share/mental-wellness-sop"
+
+
+def read(path):
+    return json.loads((ROOT / path).read_text(encoding="utf-8"))
+
+
+def load_corpus(excluded_ids):
+    sources = index_unique(
+        Source.model_validate(row) for row in read("data/sources/catalog.json")
+    )
+    path = ROOT / "data/sources/passages.jsonl"
+    passages = [
+        Passage.model_validate_json(line)
+        for line in path.read_text(encoding="utf-8").splitlines()
+        if line.strip()
+    ]
+    validate_corpus(passages, sources)
+    if set(excluded_ids) - {passage.id for passage in passages}:
+        raise ValueError("Unknown passage in demo exclusion list")
+    return sources, [passage for passage in passages if passage.id not in excluded_ids]
+
+
+def review_attempt(provider, context, available, criteria):
+    query = context.get("initial_query") or evidence.choose_query(provider, context)
+    matches = search(query, available)
+    context["matches"] = [passage.model_dump() for passage in matches]
+
+    draft = writer.draft(provider, context)
+    selected = next((passage for passage in matches if passage.id == draft.citation), None)
+    claim = selected.excerpt if selected else None
+    context.update(claim=claim, citation=draft.citation, criteria=criteria)
+    review = reviewer.review(provider, context)
+
+    # A model verdict alone cannot authorize an absent or invented citation.
+    accepted = selected is not None and review.supported
+    reason = review.reason
+    if review.supported and selected is None:
+        reason = "No valid retrieved citation."
+    attempt = {
+        "query": query,
+        "matches": context["matches"],
+        "citation": draft.citation,
+        "claim": claim,
+        "review": review.model_dump(),
+        "accepted": accepted,
+        "reason": reason,
+    }
+    return attempt, selected if accepted else None
+
+
+def run(provider: Provider, case: str, chapter_id="handoff"):
+    if case not in DEMO_CASES:
+        raise ValueError("Unknown demo case")
+
+    chapter = read("config/chapters.json")[chapter_id]
+    rubric = read("config/rubric.json")
+    demo = read(f"demo/{case}/case.json")
+    scenario = read("data/scenarios.json")[demo["scenario"]]
+    sources, available = load_corpus(demo["exclude"])
+
+    history = []
+    accepted = None
+    for _ in range(1 + rubric["max_retries"]):
+        context = {"chapter": chapter, "scenario": scenario, "history": list(history)}
+        if not history and "initial_query" in demo:
+            context["initial_query"] = demo["initial_query"]
+        attempt, accepted = review_attempt(provider, context, available, rubric["criteria"])
+        history.append(attempt)
+        if accepted:
+            break
+
+    return {
+        "chapter": chapter,
+        "scenario": scenario,
+        "case": case,
+        "status": "supported" if accepted else "unresolved",
+        "attempts": history,
+        "retry_count": len(history) - 1,
+        "unresolved_claims": [] if accepted else [scenario["question"]],
+        "passage": accepted.model_dump() if accepted else None,
+        "source": sources[accepted.source_id].model_dump(mode="json") if accepted else None,
+    }
+(.venv) PS C:\Users\[local-user]\Downloads\mental-wellness-sop> python -m sop_pipeline --provider mock --case supported
+supported C:\Users\[local-user]\Downloads\mental-wellness-sop\outputs\supported-d0080f2e8b03
+(.venv) PS C:\Users\[local-user]\Downloads\mental-wellness-sop> python -m sop_pipeline --provider mock --case missing_evidence
+unresolved C:\Users\[local-user]\Downloads\mental-wellness-sop\outputs\missing_evidence-6e95bc887946
+(.venv) PS C:\Users\[local-user]\Downloads\mental-wellness-sop> python -m evaluation.run
+PASS supported (supported, retries=0)
+PASS missing_evidence (unresolved, retries=1)
+PASS retry_recovery (supported, retries=1)
+3/3 cases passed
+(.venv) PS C:\Users\[local-user]\Downloads\mental-wellness-sop> python -m pytest -qpython -m sop_pipeline --provider groq --case supported
+ERROR: usage: python -m pytest [options] [file_or_dir] [file_or_dir] [...]
+python -m pytest: error: unrecognized arguments: --provider --case
+  inifile: C:\Users\[local-user]\Downloads\mental-wellness-sop\pyproject.toml
+  rootdir: C:\Users\[local-user]\Downloads\mental-wellness-sop
+
+(.venv) PS C:\Users\[local-user]\Downloads\mental-wellness-sop> 

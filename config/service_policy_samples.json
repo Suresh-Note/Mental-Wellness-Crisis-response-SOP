@@ -1,0 +1,181 @@
+{
+  "POL-01": {
+    "when": "Check cover at every shift change and whenever the duty roster changes.",
+    "steps": [
+      "Compare the shift hours, site, primary on-call clinician and backup against the current duty roster.",
+      "Test the approved secure channel without sending any personal information.",
+      "Ask the incoming clinician to repeat outstanding tasks and confirm acceptance before the outgoing clinician leaves."
+    ],
+    "exception": "If the primary is unavailable, contact the backup and escalate any remaining gap to the duty manager. In immediate danger, use the emergency route without waiting for a reply.",
+    "record": "Log the roster version, contact attempts, acknowledgement time and any gaps in cover.",
+    "complete_when": "Close the handover when a named duty role has accepted every open task and the team knows how to reach that role."
+  },
+  "POL-02": {
+    "when": "Use this process when a person misses an agreed check-in or cannot be reached.",
+    "steps": [
+      "Review the agreed contact plan, last contact and any outstanding safety concerns with the supervisor.",
+      "Check which channels, times and messages the person authorised before trying again.",
+      "Use the agreed contact route and protect confidential information in any message.",
+      "Ask the supervisor to decide who will try next and when to reassess the situation."
+    ],
+    "exception": "If there is immediate danger, contact local emergency services immediately. If contact permissions are unclear, pause routine outreach and ask the supervisor to review them.",
+    "record": "Record the time, approved channel, outcome of each attempt and the next decision point in the secure record.",
+    "complete_when": "Keep the task open until contact is restored or the supervisor confirms and assigns an alternative plan."
+  },
+  "POL-03": {
+    "when": "In immediate danger, contact local emergency services immediately.",
+    "steps": [
+      "Use the verified emergency contact for the current location from the authorised directory. Never use an AI-generated number.",
+      "For a remote consultation, confirm the person's current location for emergency assistance without delaying the response.",
+      "Ask a colleague to coordinate access and confirm which responder has accepted the request.",
+      "At shift change, check the directory issuer, hours, last verification date and backup route for every site."
+    ],
+    "exception": "If the primary route is unavailable, use the verified backup route and alert the duty lead to the failure.",
+    "record": "Record the site, time, route, receiving role and any unresolved access issue in the secure incident log.",
+    "complete_when": "Confirm that the responder has received the request and that someone remains responsible for the handover."
+  },
+  "POL-04": {
+    "when": "In immediate danger, contact emergency services now and coordinate transfer with the receiving team.",
+    "steps": [
+      "Identify the sending clinician, receiving service and secure channel for the handover.",
+      "Share only essential information about the current concern, actions already taken and outstanding needs.",
+      "Ask the receiving clinician to repeat the priority actions, confirm receipt and explicitly accept responsibility.",
+      "Keep the sending clinician responsible until acceptance is confirmed."
+    ],
+    "exception": "If acceptance is delayed or declined, activate the transfer contingency procedure and alert the duty lead without delaying emergency assistance.",
+    "record": "Record the time, receiving role, agreed tasks, outstanding concerns and any change of destination.",
+    "complete_when": "Complete the transfer only after the receiving team acknowledges responsibility and each outstanding task has an owner."
+  },
+  "POL-05": {
+    "when": "When a person reports a physical symptom, consider it separately from their account of emotional distress.",
+    "steps": [
+      "Check for immediate danger first and contact local emergency services immediately in an emergency.",
+      "Ask what changed, when it began and how it affects everyday activities. Distinguish reported symptoms from direct observations.",
+      "Arrange a medical assessment with a qualified medical professional using the approved route for the urgency of the concern.",
+      "Check that the receiving service has received the request and explain the next step to the person."
+    ],
+    "exception": "If the referral is declined or unconfirmed, ask the duty clinician to review the situation and arrange an alternative route.",
+    "record": "Document the person's account, observations, escalation decisions, receiving role and review time.",
+    "complete_when": "Keep responsibility assigned until a qualified clinician confirms receipt and agrees who will follow up."
+  },
+  "POL-06": {
+    "when": "Use this assessment at intake or when the person reports a change in their circumstances.",
+    "steps": [
+      "Ask what matters most to the person, when the difficulty began and what has changed since then.",
+      "Explore sleep, concentration and daily functioning using a recent example from work, study or home.",
+      "Ask about relevant history, existing support, safety concerns and what has helped so far.",
+      "Summarise what you heard in plain language, invite corrections and agree one priority and a way to review progress."
+    ],
+    "exception": "If immediate danger emerges, switch to the emergency procedure. If information is incomplete, mark the uncertainty and identify who will clarify it.",
+    "record": "Record the person's account, observations and interpretation separately. Check any AI summary against the original account before using it.",
+    "complete_when": "Finish when the person has had a chance to correct the summary and the responsible clinician has documented the next action and review plan."
+  },
+  "POL-07": {
+    "when": "Check the basis for disclosure whenever someone requests information or the person changes their consent.",
+    "steps": [
+      "Confirm the requester's identity, authority, purpose and the specific information requested using an approved channel.",
+      "Explain confidentiality limits in accessible language and check what the person understands and permits.",
+      "Review consent, any withdrawal, the authorised recipient and the permitted scope against current local requirements.",
+      "Release only permitted information through the approved secure channel after verifying the destination."
+    ],
+    "exception": "If capacity, safeguarding or an exception is in question, pause routine disclosure and refer to the privacy lead. Use the approved emergency process for urgent exceptions.",
+    "record": "Record the request, basis, consent decision, reviewer, information released or withheld and the reason. Keep personal details out of the AI workspace.",
+    "complete_when": "Close the request when the decision has been communicated through the authorised route and any further review has an owner."
+  },
+  "POL-08": {
+    "when": "Check record controls before granting access, making a correction, transferring a file or disposing of a record.",
+    "steps": [
+      "Verify identity, authorised role, purpose and the minimum access needed for the specific record.",
+      "Use approved secure storage and transfer channels. Log access and check delivery with the intended recipient.",
+      "Route corrections to the records lead and preserve the original entry, amendment date and reason.",
+      "Check the retention schedule for the record type and obtain documented disposal authorisation before deletion."
+    ],
+    "exception": "If a hold applies, suspend disposal. If access appears unauthorised, stop the transfer and refer it to the privacy lead for review.",
+    "record": "Log the request, access decision, reviewer, changes and any hold or disposal decision in the secure audit trail.",
+    "complete_when": "Confirm that the access or correction matches the decision and that any unresolved restriction has a review date."
+  },
+  "POL-09": {
+    "when": "Check service scope at intake and whenever a new request falls outside the agreed plan.",
+    "steps": [
+      "Clarify the person's request, preferred communication format and the decision they need help with.",
+      "Check the proposed practitioner's credentials, supervision requirements and permissions for the service and location.",
+      "Assign psychological assessment, therapy and counselling only to qualified practitioners acting within their approved scope.",
+      "Route medical and medication questions to an authorised medical professional. A qualified professional reviews all AI-assisted drafts and makes clinical decisions."
+    ],
+    "exception": "If the request exceeds available expertise, ask the supervisor to arrange an alternative service and explain the handover to the person.",
+    "record": "Record the request, scope check, assigned role, supervision needs and any referral in the secure intake record.",
+    "complete_when": "Confirm the receiving professional has accepted the task and the person understands who is responsible for the next contact."
+  },
+  "POL-10": {
+    "when": "Name the responsible clinician at intake and check ownership at every change of shift, team or setting.",
+    "steps": [
+      "Confirm the incoming clinician's identity, role and authority through the secure handover channel.",
+      "Summarise current concerns, agreed actions, relevant preferences, deadlines and what is still uncertain.",
+      "Ask the receiver to repeat priority actions, clarify differences and explicitly acknowledge responsibility.",
+      "Tell the person which team will follow up and how to reach it through the agreed route."
+    ],
+    "exception": "If acceptance is unavailable, the outgoing clinician remains responsible and escalates the gap to the duty lead for alternative cover.",
+    "record": "Record the handover time, sending and receiving roles, acknowledgement and outstanding tasks with due dates.",
+    "complete_when": "Close the handover only after the receiver confirms each task and the record shows who is responsible."
+  },
+  "POL-11": {
+    "when": "Consider a referral when the person requests specialist support or their needs exceed the service's scope.",
+    "steps": [
+      "Discuss the reason for referral, available options, preferences and practical barriers with the person.",
+      "Check eligibility, urgency, accessibility and the receiving team's current arrangements.",
+      "Confirm authority to share information and send only the agreed details through the secure referral channel.",
+      "Check receipt and acceptance separately. Explain who will provide support while the referral is pending."
+    ],
+    "exception": "If the referral is declined or unanswered, return it to the referring clinician to discuss alternatives and agree a review date.",
+    "record": "Record the person's decision, receiving service, outstanding barriers, next contact and responsible clinician.",
+    "complete_when": "Keep the referral open until the receiving team accepts it or the person and clinician agree a documented alternative."
+  },
+  "POL-12": {
+    "when": "Start discharge planning before the agreed end of care or a change of service.",
+    "steps": [
+      "Review the care summary, outstanding assessments, agreed goals and remaining concerns with the person.",
+      "Agree how to request further support, what to do in an emergency and when follow-up will take place.",
+      "Check understanding by inviting the person to describe the next steps. Provide a copy in their preferred accessible format.",
+      "Verify authorised recipients, send the plan securely and ask the receiving team to confirm receipt."
+    ],
+    "exception": "If a task has no owner or the receiving team cannot confirm arrangements, refer the gap to the responsible clinician before closing the plan.",
+    "record": "Record the plan version, agreed recipients, delivery method, receipt and named owner for each outstanding task.",
+    "complete_when": "Complete the handover when the person has the plan and the follow-up clinician accepts the remaining actions."
+  },
+  "POL-13": {
+    "when": "Agree follow-up before ending a consultation, after a referral or when the care plan changes.",
+    "steps": [
+      "Choose one change the person would like to review and ask how they would recognise progress in daily life.",
+      "Agree the appointment, accessible contact method, backup arrangement and who will initiate contact.",
+      "Explain how to request earlier support and check that the person understands the plan.",
+      "At the next contact, compare progress with the agreed goal, discuss barriers and decide together whether to adjust the plan."
+    ],
+    "exception": "If a check-in is missed, alert the duty supervisor and follow the missed-contact procedure using only authorised channels.",
+    "record": "Record the agreed goal, next contact, responsible clinician, changes since the last review and any outstanding questions.",
+    "complete_when": "Confirm that the follow-up clinician accepts responsibility and that the person knows how and when the next review will happen."
+  },
+  "POL-14": {
+    "when": "Review competence before independent duties, after a procedure changes or when a gap is identified.",
+    "steps": [
+      "Set observable criteria for a fictional consultation covering crisis recognition, emergency escalation, referral and handover.",
+      "Observe the practitioner explain consent and confidentiality, adapt communication to language and accessibility needs and check understanding.",
+      "Ask the practitioner to document the encounter, identify an unsupported AI suggestion and locate the correct procedure.",
+      "Compare observed actions with the criteria and give specific feedback on what to practise next."
+    ],
+    "exception": "If an essential skill is missed, arrange supervised practice and a refresher before repeating the observation.",
+    "record": "Record the exercise, assessor, observed skills, gaps, supervision arrangements and reassessment date.",
+    "complete_when": "Sign off only when the assessor has observed all required skills and documented the outcome."
+  },
+  "POL-15": {
+    "when": "Review the procedure when guidance changes, a service issue is identified or a scheduled review is due.",
+    "steps": [
+      "Compare the current version with its sources, identify affected procedures and assign each change to an owner.",
+      "Ask the clinical lead to review changes and test the revised steps against a fictional case.",
+      "Require documented professional approval and completion of mandatory checks before release.",
+      "Withdraw superseded copies, notify affected teams and check that staff can find the current version."
+    ],
+    "exception": "If evidence conflicts or approval is missing, hold the revision and refer the issue to the governance lead for a documented decision.",
+    "record": "Record the version, effective date, source references, change history, approver and next review date in the register.",
+    "complete_when": "Close the revision after the authorised version is available at each service point and outstanding issues have owners."
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "CH-01/Service scope": "106dcda7a3f1e4d54efdeeb6f6475f5c1dc7de360f4ab2e3ae9c00843aa3864d",
+  "CH-02/Clinical ownership": "8aef002b3f544400ee670613abd55ed4bce53b8f0e7fe3482cfb9d9a77770454",
+  "CH-03/Physical symptoms": "1eb3ef170b850a5af39e8eaa6a1a53e2fd6688accb9f9ad2bf6cf147093e42bd",
+  "CH-03/Assessment protocol": "7d95bccf06e7957ac16c21b2801fc7480d868e878c35733f6c9995572a6140fc",
+  "CH-05/Emergency route": "2193de4e003741e2a68d2268345b69fb9baf88907d1e66143ccc9500b7d41ffd",
+  "CH-05/Emergency transfer": "ba1930aacccfb7b378ad19b3d1327632e875b692cc10011b44ff334e955e19ee",
+  "CH-06/Referral criteria": "3bfa133534bbd243172cbbbff9a1549fd4f96e4a99ab86a4272519c78cadb5e0",
+  "CH-07/On-call cover": "7d55b239b43a62a4d56f4414b00e8697314e12be7ee94493bbda6711477bdb68",
+  "CH-07/Escalation if unreachable": "02d1c394f0ef56f848b81267a527560ccc00578c0cd8f39b94db80237957c87b",
+  "CH-08/Consent and exceptions": "aac38d2651db8a64d5be5b072ac3fc9761e79ed5716cd65e6c50bc2001eac4ca",
+  "CH-09/Record controls": "3c9ac2ed8b4299850928d3ddb54c7b72493053b6dd7f234a80a408625c99786f",
+  "CH-10/Discharge arrangements": "bcc04827a33afce545b590eb417e8be38ff79ce8a102669a099897ef1cfcb188",
+  "CH-10/Follow-up ownership": "df7a1721f0c863e8207e43f356b82edf5ab6471da2240a0b64007ef9e212e150",
+  "CH-11/Competency review": "3f2236039e9cd425b3ee0d6b32b9df8ac36cd1b2bcc30f559d82994a7897523d",
+  "CH-12/Clinical governance": "cca980028544c31f2d234773e1bef0a58bd6c5dd708441599dfc60ea4ccacadb"
+}

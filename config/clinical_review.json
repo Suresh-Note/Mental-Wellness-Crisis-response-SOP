@@ -1,0 +1,14 @@
+{
+  "CH-01": ["Service lead", "Which requests are within this service’s remit, and who will handle anything outside it?"],
+  "CH-02": ["Shift lead", "Can the person identify the responsible clinician and the handover contact?"],
+  "CH-03": ["Assessing clinician", "Which observations were reported, what is still unclear, and which assessment pathway needs confirmation?"],
+  "CH-04": ["Responding clinician", "Has immediate safety been considered before asking the person to describe the event?"],
+  "CH-05": ["Emergency coordinator", "Which local emergency route has been verified, and who will confirm receipt of the handover?"],
+  "CH-06": ["Referring clinician", "What support was offered, what did the person prefer, and how can they return if they decline?"],
+  "CH-07": ["On-call coordinator", "Who accepted the handover, what was read back, and which backup route still needs verification?"],
+  "CH-08": ["Privacy reviewer", "What is the purpose of sharing, who is authorised, and which consent or exception rules remain unverified?"],
+  "CH-09": ["Records lead", "How are access, corrections and retention authorised under the service’s current records policy?"],
+  "CH-10": ["Follow-up coordinator", "Who accepted follow-up, how will contact happen, and what is the plan if contact fails?"],
+  "CH-11": ["Clinical supervisor", "How will the team demonstrate handover skills and check communication accessibility?"],
+  "CH-12": ["Document owner", "Which version, review date, evidence changes and approvals are recorded before use?"]
+}

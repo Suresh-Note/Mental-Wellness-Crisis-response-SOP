@@ -1,0 +1,78 @@
+[
+  {
+    "case": "supported",
+    "expected_unresolved": [],
+    "question": "Does discharge planning apply to this discharge from a mental health establishment?",
+    "expected_passages": ["MHCA-98-2", "MHCA-98-3"],
+    "expected_citation": "MHCA-98-3",
+    "expected_status": "supported",
+    "expected_retries": 0
+  },
+  {
+    "case": "missing_evidence",
+    "expected_unresolved": ["Does discharge planning apply to this discharge from a mental health establishment?"],
+    "question": "Does discharge planning apply to this discharge from a mental health establishment?",
+    "expected_passages": ["MHCA-98-2"],
+    "expected_citation": null,
+    "expected_status": "unresolved",
+    "expected_retries": 1
+  },
+  {
+    "case": "retry_recovery",
+    "expected_attempt_rankings": [["MHCA-98-2"], ["MHCA-98-3", "MHCA-98-2"]],
+    "expected_unresolved": [],
+    "question": "Does discharge planning apply to this discharge from a mental health establishment?",
+    "expected_passages": ["MHCA-98-2", "MHCA-98-3"],
+    "expected_citation": "MHCA-98-3",
+    "expected_status": "supported",
+    "expected_retries": 1
+  },
+  {
+    "case": "missing_plan_contents",
+    "question": "Does discharge planning apply to this discharge from a mental health establishment?",
+    "expected_passages": ["MHCA-98-3"],
+    "expected_citation": "MHCA-98-3",
+    "expected_status": "partially_supported",
+    "expected_retries": 1,
+    "expected_unresolved": ["What should the discharge plan describe?"],
+    "expected_sections": {
+      "Applicability": {"status": "supported", "citation": "MHCA-98-3", "retries": 0},
+      "Plan contents": {"status": "unresolved", "citation": null, "retries": 1}
+    }
+  },
+  {
+    "case": "full_handoff",
+    "question": "Does discharge planning apply to this discharge from a mental health establishment?",
+    "expected_passages": ["MHCA-98-2", "MHCA-98-3"],
+    "expected_citation": "MHCA-98-3",
+    "expected_status": "supported",
+    "expected_retries": 0,
+    "expected_unresolved": [],
+    "expected_sections": {
+      "Applicability": {"status": "supported", "citation": "MHCA-98-3", "retries": 0},
+      "Plan contents": {"status": "supported", "citation": "MHCA-98-2", "retries": 0}
+    }
+  },
+  {
+    "case": "confidentiality_supported",
+    "expected_chapter": "confidentiality",
+    "question": "To whom and for what purpose does section 23(2)(b) allow information to be released?",
+    "expected_passages": ["MHCA-23-2B"],
+    "expected_citation": "MHCA-23-2B",
+    "expected_status": "supported",
+    "expected_retries": 0,
+    "expected_unresolved": []
+  },
+  {
+    "case": "confidentiality_missing_evidence",
+    "expected_chapter": "confidentiality",
+    "question": "To whom and for what purpose does section 23(2)(b) allow information to be released?",
+    "expected_passages": [],
+    "expected_citation": null,
+    "expected_status": "unresolved",
+    "expected_retries": 1,
+    "expected_unresolved": [
+      "To whom and for what purpose does section 23(2)(b) allow information to be released?"
+    ]
+  }
+]

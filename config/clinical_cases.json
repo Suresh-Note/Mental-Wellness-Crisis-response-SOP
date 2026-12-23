@@ -1,0 +1,72 @@
+{
+  "stress": {
+    "name": "Stress and sleep",
+    "description": "Work has been overwhelming for three weeks. I lie awake scrolling on my phone and I struggle to focus the next day.",
+    "chapters": [
+      3,
+      6,
+      10
+    ],
+    "urgent": false
+  },
+  "intake": {
+    "name": "Initial consultation",
+    "description": "An adult reports withdrawing from friends and wants to discuss support at their own pace.",
+    "chapters": [
+      1,
+      2,
+      3,
+      4,
+      6
+    ],
+    "urgent": false
+  },
+  "crisis": {
+    "name": "Immediate safety concern",
+    "description": "During a consultation a person reports immediate danger. The clinician needs to check the emergency handover route.",
+    "chapters": [
+      4,
+      5,
+      7
+    ],
+    "urgent": true
+  },
+  "privacy": {
+    "name": "Confidentiality and family contact",
+    "description": "A person asks whether a relative can read their consultation notes without permission.",
+    "chapters": [
+      8,
+      9
+    ],
+    "urgent": false
+  },
+  "referral": {
+    "name": "Specialist referral",
+    "description": "A person declines a routine referral today and asks if they can come back later.",
+    "chapters": [
+      6,
+      10
+    ],
+    "urgent": false
+  },
+  "handover": {
+    "name": "Shift handover",
+    "description": "An on-call clinician needs to confirm the receiving team and how receipt will be recorded.",
+    "chapters": [
+      2,
+      7,
+      9
+    ],
+    "urgent": false
+  },
+  "discharge": {
+    "name": "Discharge planning",
+    "description": "A treating team is planning discharge from a mental health establishment and needs to confirm who will follow up.",
+    "chapters": [
+      6,
+      9,
+      10
+    ],
+    "urgent": false
+  }
+}

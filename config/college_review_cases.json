@@ -1,0 +1,225 @@
+{
+  "passage_ids": [
+    "WHO-PFA-PRIVACY",
+    "WHO-PFA-RETURN",
+    "WHO-CHECK-IN",
+    "WHO-PFA-14",
+    "IND-ERSS-112",
+    "WHO-DANGER-2021",
+    "WHO-SUICIDE-2026",
+    "NHS-BREATH-2024"
+  ],
+  "cases": {
+    "witness_distress": [
+      {
+        "title": "Listen to the witness",
+        "question": "How should staff listen to a witness who is distressed after an incident?",
+        "citation": "WHO-PFA-14"
+      },
+      {
+        "title": "Witness support handoff",
+        "question": "Confirm the staff contact for continuing witness support.",
+        "citation": null,
+        "staff_response": "We can sit together for a moment. You can tell me as much or as little as you want. Would you prefer somewhere quieter?",
+        "follow_up": [
+          "Confirm who is available for continuing support and ask the student how they would like to be contacted."
+        ]
+      }
+    ],
+    "unreachable_student": [
+      {
+        "title": "Emergency assistance",
+        "question": "What emergency assistance can staff request when a report suggests immediate danger?",
+        "citation": "IND-ERSS-112"
+      },
+      {
+        "title": "Campus welfare check",
+        "question": "Confirm the authorised welfare-check lead and the route for reporting the last known location.",
+        "citation": null,
+        "staff_response": "I understand why you are worried. When did you last hear from them? Do you know where they were then? Please share only what you know.",
+        "follow_up": [
+          "Verify who can receive a welfare-check request and how they confirm receipt."
+        ]
+      }
+    ],
+    "direct_disclosure": [
+      {
+        "title": "Immediate danger",
+        "question": "What should the warden do if the student is in immediate danger?",
+        "citation": "WHO-DANGER-2021"
+      },
+      {
+        "title": "Professional support",
+        "question": "How should staff help the student connect to qualified support?",
+        "citation": "WHO-SUICIDE-2026"
+      },
+      {
+        "title": "After-hours handoff",
+        "question": "Confirm the on-call staff member who can take over in person.",
+        "citation": null,
+        "staff_response": "Thank you for trusting me with this. I am here to listen. Are you thinking about suicide right now? Can I stay with you while we get help?",
+        "follow_up": [
+          "Check the current duty roster and confirm who can join the student in person."
+        ]
+      }
+    ],
+    "hostel_log_access": [
+      {
+        "title": "Explain privacy",
+        "question": "What general privacy guidance applies when responding to the student?",
+        "initial_query": "hostel log access authorised staff campus policy privacy",
+        "citation": "WHO-PFA-PRIVACY"
+      },
+      {
+        "title": "Campus disclosure policy",
+        "question": "Verify which staff roles may access the hostel log under the current hostel-records policy.",
+        "staff_response": "I understand why you want to know who can read an entry about you. I can’t confirm from the information I have whether other residents or faculty can see it. I’ll check the college’s hostel-records policy and tell you who is authorised to read the log. If access depends on someone’s role or why they need the record, I’ll explain how that applies to your question.",
+        "follow_up": [
+          "Find the current hostel-records policy and the clause that covers reading log entries. Record the policy date and clause so another staff member can check the answer.",
+          "Check residents and faculty separately. If the clause mentions designated roles, approval or exceptions, record the exact conditions. If it is silent about either group, ask the policy owner to clarify.",
+          "Follow up with the student in private. Explain what the policy confirms about each group and identify anything still awaiting clarification."
+        ],
+        "citation": null
+      }
+    ],
+    "privacy_request": [
+      {
+        "title": "Explain privacy",
+        "question": "What can the faculty member say about privacy?",
+        "citation": "WHO-PFA-PRIVACY"
+      },
+      {
+        "title": "Campus disclosure policy",
+        "question": "Confirm the college rules governing disclosure and authorised recipients.",
+        "citation": null,
+        "staff_response": "It makes sense to ask how your information will be used. I can check who is allowed to see it and explain any exceptions before you decide what to share.",
+        "follow_up": [
+          "Ask the policy owner to confirm the recipients, consent requirements and applicable exceptions."
+        ]
+      }
+    ],
+    "declined_support": [
+      {
+        "title": "Keep support available",
+        "question": "What can staff say when the student declines help at this meeting?",
+        "citation": "WHO-PFA-RETURN"
+      },
+      {
+        "title": "Access route",
+        "question": "Verify how the student can reach the campus support service later.",
+        "citation": null,
+        "staff_response": "I respect your choice. You can ask for help later, even if you do not want an appointment today. Would you like me to check how you can reach the support team when you feel ready?",
+        "follow_up": [
+          "Verify the current contact method and opening hours before sharing them with the student."
+        ]
+      }
+    ],
+    "post_crisis_followup": [
+      {
+        "title": "Follow up",
+        "question": "How can staff maintain supportive contact after the crisis?",
+        "citation": "WHO-CHECK-IN"
+      },
+      {
+        "title": "Agree a handoff",
+        "question": "Confirm who will follow up, the preferred contact method, and the next check-in.",
+        "citation": null,
+        "staff_response": "Welcome back. How are things going for you today? Would you like us to arrange a check-in at a time and in a way that feels comfortable for you?",
+        "follow_up": [
+          "Confirm the staff member, agreed time and private contact method before making a commitment."
+        ]
+      }
+    ],
+    "friend_report": [
+      {
+        "title": "Immediate safety",
+        "question": "What should the staff member receiving the report do if there is immediate danger?",
+        "citation": "WHO-DANGER-2021"
+      },
+      {
+        "title": "Support for the reported student",
+        "question": "How can staff connect the student their friend is concerned about with qualified help?",
+        "citation": "WHO-SUICIDE-2026"
+      },
+      {
+        "title": "Campus handoff",
+        "question": "Confirm who takes responsibility for checking on the student, how to reach that person after hours, and who owns the follow-up.",
+        "citation": null,
+        "staff_response": "Thank you for telling me. You did the right thing by reaching out. Is your friend in danger right now? Do you know where they are? You do not have to handle this alone.",
+        "follow_up": [
+          "Confirm which staff member has taken responsibility and how the concern will be followed up."
+        ]
+      }
+    ],
+    "online_post": [
+      {
+        "title": "Immediate danger",
+        "question": "How can staff request assistance in an immediate emergency?",
+        "citation": "IND-ERSS-112"
+      },
+      {
+        "title": "After-hours procedure",
+        "question": "Who checks the student's location, when should staff escalate if the student cannot be found, and how should staff document the actions?",
+        "citation": null,
+        "staff_response": "Thank you for bringing this to me. When did you see the post? Do you know where the student might be now? You do not need to investigate this yourself.",
+        "follow_up": [
+          "Verify the current after-hours escalation route and who will acknowledge the handover."
+        ]
+      }
+    ],
+    "exam_drill": [
+      {
+        "title": "Pause the exam",
+        "question": "How should the invigilator pause the exam and request medical help?",
+        "citation": "DEC-EXAM-1"
+      },
+      {
+        "title": "Confirm the handover",
+        "question": "Who confirms the handover and when can a quiet room be offered?",
+        "citation": "DEC-EXAM-2"
+      },
+      {
+        "title": "Arrange follow-up",
+        "question": "How should staff arrange a voluntary counsellor check-in and exam follow-up?",
+        "citation": "DEC-EXAM-3"
+      }
+    ],
+    "exam_distress": [
+      {
+        "title": "Medical assessment",
+        "question": "Should staff assume the cause of shortness of breath or seek medical assessment?",
+        "initial_query": "shortness of breath cause self-diagnose GP",
+        "citation": "NHS-BREATH-2024"
+      },
+      {
+        "title": "Exam and follow-up procedure",
+        "question": "Verify the exam interruption rules, quiet-room arrangements and counsellor follow-up with the exam office.",
+        "follow_up": [
+          "Ask the exam office for the current interruption policy and the person who records the pause.",
+          "Confirm who accepts the handover and when a quiet room may be offered.",
+          "Check how the student can opt into follow-up and how the exam office communicates the next step."
+        ],
+        "citation": null
+      }
+    ],
+    "missing_contacts": [
+      {
+        "title": "Counsellor contact",
+        "question": "Verify the on-call counsellor contact.",
+        "citation": null,
+        "staff_response": "I am glad you came to ask for help. Is there any immediate danger? I can help check which support service is available now.",
+        "follow_up": [
+          "Check the current staff directory and verify the contact before sharing it."
+        ]
+      },
+      {
+        "title": "Campus emergency contact",
+        "question": "Verify the campus emergency contact.",
+        "citation": null,
+        "follow_up": [
+          "Verify the campus emergency contact and backup against the current duty roster."
+        ]
+      }
+    ]
+  }
+}

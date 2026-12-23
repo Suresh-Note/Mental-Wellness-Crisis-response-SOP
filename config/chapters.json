@@ -1,0 +1,26 @@
+{
+  "handoff": {
+    "title": "Handoff and documentation",
+    "manual_case": "full_handoff",
+    "objective": "Review discharge planning applicability and plan contents.",
+    "passage_ids": ["MHCA-98-3", "MHCA-98-2"],
+    "section_citations": {
+      "Applicability": ["MHCA-98-3"],
+      "Plan contents": ["MHCA-98-2"]
+    },
+    "required_sections": [
+      "Applicability",
+      "Plan contents"
+    ]
+  },
+  "confidentiality": {
+    "title": "Confidentiality during care handoffs",
+    "manual_case": "confidentiality_supported",
+    "objective": "Identify the recipients and purpose of the care-related disclosure exception.",
+    "required_sections": ["Sharing with receiving professionals"],
+    "passage_ids": ["MHCA-23-2B"],
+    "section_citations": {
+      "Sharing with receiving professionals": ["MHCA-23-2B"]
+    }
+  }
+}

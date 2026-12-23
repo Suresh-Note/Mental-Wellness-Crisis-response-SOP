@@ -1,0 +1,376 @@
+[
+  {
+    "id": "CH-01",
+    "title": "Scope and professional boundaries",
+    "objective": "Define the remit of the mental health service and the limits of each clinician's role.",
+    "dependencies": [],
+    "sections": [
+      {
+        "title": "Role boundaries",
+        "question": "What should a responder clarify about their role in a crisis?",
+        "citation": "WHO-PFA-LIMITS"
+      },
+      {
+        "title": "Service scope",
+        "question": "Who may provide intake, assessment and treatment in this setting?",
+        "citation": null,
+        "institutional": true,
+        "follow_up": [
+          "Check the service charter, scope of practice and supervision arrangements."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CH-02",
+    "title": "Clinical roles and accountability",
+    "objective": "Assign responsibility across psychiatry, psychology and the wider care team.",
+    "dependencies": [
+      "CH-01"
+    ],
+    "sections": [
+      {
+        "title": "Shift responsibility",
+        "question": "What should the person know about responsibility for their care on each shift?",
+        "citation": "WHO-SHIFT-ROLE"
+      },
+      {
+        "title": "Clinical ownership",
+        "question": "Who leads the assessment, accepts the referral and confirms transfer of responsibility?",
+        "citation": null,
+        "institutional": true,
+        "follow_up": [
+          "Obtain the signed responsibilities matrix for psychiatrists, psychologists and intake clinicians."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CH-03",
+    "title": "Assessment and formulation",
+    "objective": "Distinguish reported observations from clinical conclusions and identify assessment needs.",
+    "dependencies": [
+      "CH-01",
+      "CH-02"
+    ],
+    "sections": [
+      {
+        "title": "Warning signs",
+        "question": "What observations may warrant further assessment?",
+        "citation": "WHO-SIGNS-2026"
+      },
+      {
+        "title": "Physical symptoms",
+        "question": "How should unexplained physical symptoms be assessed?",
+        "citation": null,
+        "institutional": true,
+        "follow_up": [
+          "Verify the medical assessment procedure and urgent referral criteria."
+        ]
+      },
+      {
+        "title": "Assessment protocol",
+        "question": "How does the clinician document an individual formulation and agree the next steps?",
+        "citation": null,
+        "institutional": true,
+        "follow_up": [
+          "Verify the service assessment protocol, required observations and review criteria."
+        ]
+      },
+      {
+        "title": "Stress and daily routines",
+        "question": "How might a daily schedule help someone manage their time?",
+        "citation": "WHO-STRESS-ROUTINE"
+      },
+      {
+        "title": "Sleep and stress",
+        "question": "Which sleep habit can be discussed if stress is affecting sleep?",
+        "citation": "WHO-STRESS-SLEEP"
+      }
+    ]
+  },
+  {
+    "id": "CH-04",
+    "title": "Crisis response and engagement",
+    "objective": "Check immediate safety before routine conversation.",
+    "dependencies": [
+      "CH-02",
+      "CH-03"
+    ],
+    "sections": [
+      {
+        "title": "Immediate danger",
+        "question": "What action takes priority in immediate danger?",
+        "citation": "WHO-DANGER-2021"
+      },
+      {
+        "title": "Supportive listening",
+        "question": "What should clinicians avoid when inviting someone to describe a distressing event?",
+        "citation": "WHO-PFA-14"
+      }
+    ]
+  },
+  {
+    "id": "CH-05",
+    "title": "Emergency escalation",
+    "objective": "Identify emergency pathways and the responsibilities of the responding team.",
+    "dependencies": [
+      "CH-04"
+    ],
+    "sections": [
+      {
+        "title": "Immediate safety",
+        "question": "What takes priority over routine referral?",
+        "citation": "WHO-DANGER-2021"
+      },
+      {
+        "title": "Emergency route",
+        "question": "Which local emergency contacts are verified for the current setting?",
+        "citation": null,
+        "institutional": true,
+        "follow_up": [
+          "Check the official directory with the clinical lead. Never guess a telephone number."
+        ]
+      },
+      {
+        "title": "Emergency transfer",
+        "question": "Who initiates and accepts an urgent transfer in this service?",
+        "citation": null,
+        "institutional": true,
+        "follow_up": [
+          "Verify the emergency team, transfer route, fallback and confirmation of receipt."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CH-06",
+    "title": "Referral and continuity of care",
+    "objective": "Coordinate specialist referrals and record the person's preferences.",
+    "dependencies": [
+      "CH-04",
+      "CH-05"
+    ],
+    "sections": [
+      {
+        "title": "Qualified support",
+        "question": "How can a person be connected with qualified help?",
+        "citation": "WHO-SUICIDE-2026"
+      },
+      {
+        "title": "Declined routine support",
+        "question": "What can the clinician explain if routine support is declined?",
+        "citation": "WHO-PFA-RETURN"
+      },
+      {
+        "title": "Referral criteria",
+        "question": "When is a specialist referral required and who confirms acceptance?",
+        "citation": null,
+        "institutional": true,
+        "follow_up": [
+          "Confirm referral criteria and responsibility at each transition."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CH-07",
+    "title": "After-hours and on-call handover",
+    "objective": "Verify out-of-hours contacts and continuity between shifts.",
+    "dependencies": [
+      "CH-02",
+      "CH-05"
+    ],
+    "sections": [
+      {
+        "title": "Shift handover",
+        "question": "How can staff check that information was heard correctly at a shift change?",
+        "citation": "WHO-SHIFT-READBACK"
+      },
+      {
+        "title": "On-call cover",
+        "question": "Who is on call and who is the backup if the primary contact is unavailable?",
+        "citation": null,
+        "institutional": true,
+        "follow_up": [
+          "Check the approved rota, secure channel and acknowledgement procedure."
+        ]
+      },
+      {
+        "title": "Escalation if unreachable",
+        "question": "What happens if a person cannot be reached after a concerning report?",
+        "citation": null,
+        "institutional": true,
+        "follow_up": [
+          "Verify local outreach responsibilities and escalation criteria."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CH-08",
+    "title": "Consent and confidentiality",
+    "objective": "Respect preferences and verify authority before disclosing information.",
+    "dependencies": [
+      "CH-02"
+    ],
+    "sections": [
+      {
+        "title": "Respecting privacy",
+        "question": "How should a person's account be treated?",
+        "citation": "WHO-PFA-PRIVACY"
+      },
+      {
+        "title": "Information sharing",
+        "question": "How much information should health workers exchange when coordinating care?",
+        "citation": "WHO-MH-EXCHANGE"
+      },
+      {
+        "title": "Consent and exceptions",
+        "question": "Who can receive information and how are consent and exceptions documented?",
+        "citation": null,
+        "institutional": true,
+        "follow_up": [
+          "Request the current consent, capacity, safeguarding and disclosure procedures."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CH-09",
+    "title": "Clinical records and access",
+    "objective": "Check that records are accurate, protected and retained appropriately.",
+    "dependencies": [
+      "CH-07",
+      "CH-08"
+    ],
+    "sections": [
+      {
+        "title": "Record access",
+        "question": "Whose access to medical records should safeguards permit?",
+        "citation": "WHO-MH-ACCESS"
+      },
+      {
+        "title": "Correcting errors",
+        "question": "What can a person request when their record contains an error of fact?",
+        "citation": "WHO-RIGHTS-CORRECTION"
+      },
+      {
+        "title": "Record controls",
+        "question": "What record, access restrictions, retention rules and correction process apply?",
+        "citation": null,
+        "institutional": true,
+        "follow_up": [
+          "Verify the records policy and secure exchange procedure."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CH-10",
+    "title": "Follow-up and discharge planning",
+    "objective": "Agree follow-up and check transfer requirements with the treating team.",
+    "dependencies": [
+      "CH-06",
+      "CH-09"
+    ],
+    "sections": [
+      {
+        "title": "Follow-up contact",
+        "question": "How can a care team maintain supportive contact?",
+        "citation": "WHO-CHECK-IN"
+      },
+      {
+        "title": "Social support",
+        "question": "How can the clinician discuss support from a trusted person?",
+        "citation": "WHO-STRESS-CONNECT"
+      },
+      {
+        "title": "Discharge arrangements",
+        "question": "What local documentation and transfer planning apply?",
+        "citation": null,
+        "institutional": true,
+        "follow_up": [
+          "Confirm scope, consent and continuity arrangements with the receiving service."
+        ]
+      },
+      {
+        "title": "Follow-up ownership",
+        "question": "Who accepts responsibility for the next appointment and missed contacts?",
+        "citation": null,
+        "institutional": true,
+        "follow_up": [
+          "Check the agreed contact, responsible clinician and missed appointment route."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CH-11",
+    "title": "Training and supervision",
+    "objective": "Check professional competency, supervision and accessible communication.",
+    "dependencies": [
+      "CH-04",
+      "CH-05",
+      "CH-07",
+      "CH-08",
+      "CH-09",
+      "CH-10"
+    ],
+    "sections": [
+      {
+        "title": "Accessible communication",
+        "question": "What communication options can help when language or sensory barriers arise?",
+        "citation": "WHO-RIGHTS-FORMATS"
+      },
+      {
+        "title": "Team training",
+        "question": "Which skills should the team develop for patient safety?",
+        "citation": "WHO-SAFETY-TEAM"
+      },
+      {
+        "title": "Competency review",
+        "question": "How are handovers rehearsed and accessibility needs addressed?",
+        "citation": null,
+        "institutional": true,
+        "follow_up": [
+          "Verify supervision, simulation records and accessible materials."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CH-12",
+    "title": "Governance and approvals",
+    "objective": "Maintain an approved version, source register and named reviewers.",
+    "dependencies": [
+      "CH-01",
+      "CH-02",
+      "CH-03",
+      "CH-04",
+      "CH-05",
+      "CH-06",
+      "CH-07",
+      "CH-08",
+      "CH-09",
+      "CH-10",
+      "CH-11"
+    ],
+    "sections": [
+      {
+        "title": "Learning from incidents",
+        "question": "How should incident reporting support patient safety improvement?",
+        "citation": "WHO-SAFETY-LEARNING"
+      },
+      {
+        "title": "Clinical governance",
+        "question": "Who authorises the controlled SOP and when is it next reviewed?",
+        "citation": null,
+        "institutional": true,
+        "follow_up": [
+          "Obtain the signed governance policy and documented review schedule."
+        ]
+      }
+    ]
+  }
+]

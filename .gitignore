@@ -1,0 +1,23 @@
+.env
+.venv/
+.venv-release/
+__pycache__/
+.pytest_cache/
+pytest-cache-files-*/
+.vscode/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+outputs/
+/.checkpoints/
+/runs.sqlite3
+/runs.sqlite3-*
+*.zip
+node_modules/
+*.tsbuildinfo
+frontend/.env*
+frontend/test-results/
+frontend/playwright-report/
+# Local, organisation-owned policy and approval records
+/policies/
