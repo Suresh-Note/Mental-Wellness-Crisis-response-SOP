@@ -1,8 +1,0 @@
-{
-  "criteria": [
-    "Answer the current section question for the stated scenario.",
-    "Use a retrieved passage with an exact locator.",
-    "Publish the procedure only if its action is supported by the verbatim source excerpt."
-  ],
-  "max_retries": 1
-}
