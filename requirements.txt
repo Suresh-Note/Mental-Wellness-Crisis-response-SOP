@@ -7,4 +7,8 @@ pytest==9.2.0
 starlette==1.10.0; python_version >= "3.11"
 uvicorn==0.56.0; python_version >= "3.11"
 reportlab==5.2.0; python_version >= "3.11"
-# Optional offline model inference is pinned in requirements-semantic.txt.
+
+# Embeddings: sentence-transformers/all-MiniLM-L6-v2
+# Evidence verification: cross-encoder/nli-deberta-v3-base
+# Download both sets of weights once with python -m sop_pipeline.model_check --download
+-r requirements-semantic.txt

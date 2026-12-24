@@ -2,12 +2,13 @@
 
 ## Local evidence verification
 
-For hosted consultations install the optional libraries once in your existing virtual
-environment. Fetch the model weights once per Windows account. The second command
-downloads public model files, and the last two commands work offline.
+The main requirements include the libraries for MiniLM embeddings and DeBERTa evidence checks.
+Run these commands in your activated environment. If you already installed the current
+requirements, skip the first command. The second downloads the public weights once per
+user account. The last two commands work offline.
 
 ~~~powershell
-python -m pip install -r requirements-semantic.txt
+python -m pip install -r requirements.txt
 python -m sop_pipeline.model_check --download
 python -m sop_pipeline.model_check
 python -m evaluation.verify_claims --local-models required

@@ -1,3 +1,3 @@
-# Optional local evidence models. Mock and the base CLI stay lightweight.
+# Local model dependencies, also included by requirements.txt.
 sentence-transformers==6.3.0
 sentencepiece==0.2.3
