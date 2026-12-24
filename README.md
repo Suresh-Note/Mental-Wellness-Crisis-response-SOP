@@ -117,24 +117,7 @@ Open **[http://127.0.0.1:8000](http://127.0.0.1:8000)**. Python serves both the 
 
 The project uses **retrieval-augmented generation (RAG)**. It looks up approved passages before drafting. Python controls which citations a section may use, when to retry and when to leave a question open.
 
-```mermaid
-flowchart TD
-    A["Fictional case and role"] --> B["Identify the audience and concerns"]
-    C["Policy profile and sources"] --> D["Find approved evidence"]
-    B --> E["Draft and check each cited step"]
-    D --> E
-    E --> F["Consultation reply"]
-    E --> G["Case plan"]
-    E --> H["12-chapter SOP"]
-    F --> I["Audit and repair"]
-    G --> I
-    H --> I
-    I --> K["Professional review"]
-    classDef primary fill:#0f766e,color:#ffffff,stroke:#115e59
-    classDef report fill:#e6fffa,color:#134e4a,stroke:#14b8a6
-    class E,K primary
-    class F,G,H report
-```
+[![Workflow from a fictional case and policy sources through evidence checks, drafting, audit and professional review.](docs/images/workflow.png)](docs/images/workflow.png)
 
 | Component | What it does | Where to look |
 | --- | --- | --- |
@@ -186,20 +169,7 @@ In LLM mode, the app requests eligible chapter guides in pairs. Hosted guides mu
 
 ### What counts as self-correction?
 
-```mermaid
-flowchart TD
-    A["Audit the manual"] -->|Checks and target met| C["Keep for review"]
-    A -->|Fix available| D["Repair affected steps"]
-    A -->|Missing evidence or limit reached| H["Show open findings"]
-    D --> E["Recheck the whole manual"]
-    E -->|No regression| A
-    E -->|A check got worse| G["Restore the previous draft"]
-    G --> H
-    classDef kept fill:#0f766e,color:#ffffff,stroke:#115e59
-    classDef held fill:#fff7ed,color:#9a3412,stroke:#d97706
-    class A,C kept
-    class H held
-```
+[![The manual audit keeps a passing draft, repairs supported gaps and rechecks the result. If a check gets worse, the previous draft is restored.](docs/images/self-correction.png)](docs/images/self-correction.png)
 
 - **Reply** — A live writer can revise up to five times. Compare the first attempt with the retained reply in **Repair history**. A failed evidence or safety check can withhold a high-scoring draft.
 - **Case plan** — Up to three passes can link missing, verified procedures. The wording and policy register stay unchanged.

@@ -1,0 +1,16 @@
+flowchart TD
+    A["Fictional case and role"] --> B["Identify the audience and concerns"]
+    C["Policy profile and sources"] --> D["Find approved evidence"]
+    B --> E["Draft and check each cited step"]
+    D --> E
+    E --> F["Consultation reply"]
+    E --> G["Case plan"]
+    E --> H["12-chapter SOP"]
+    F --> I["Audit and repair"]
+    G --> I
+    H --> I
+    I --> K["Professional review"]
+    classDef primary fill:#0f766e,color:#ffffff,stroke:#115e59
+    classDef report fill:#e6fffa,color:#134e4a,stroke:#14b8a6
+    class E,K primary
+    class F,G,H report

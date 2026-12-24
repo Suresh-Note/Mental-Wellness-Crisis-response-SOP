@@ -1,0 +1,12 @@
+flowchart TD
+    A["Audit the manual"] -->|Checks and target met| C["Keep for review"]
+    A -->|Fix available| D["Repair affected steps"]
+    A -->|Missing evidence or limit reached| H["Show open findings"]
+    D --> E["Recheck the whole manual"]
+    E -->|No regression| A
+    E -->|A check got worse| G["Restore the previous draft"]
+    G --> H
+    classDef kept fill:#0f766e,color:#ffffff,stroke:#115e59
+    classDef held fill:#fff7ed,color:#9a3412,stroke:#d97706
+    class A,C kept
+    class H held
