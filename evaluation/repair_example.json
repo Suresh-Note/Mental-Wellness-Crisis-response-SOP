@@ -1,0 +1,110 @@
+{
+  "source": "Offline fault-injection test with SimulatedGroq. Fictional case and sample policies. No live API call.",
+  "scope": "Illustration of targeted repair. This is not a clinical approval.",
+  "register_sha256": "e2a387bcf2fe230194be821c6bcf1fa0cbd7a75d488ce7565625bfe2a86a06d1",
+  "case": "Work, sleep and daytime concentration",
+  "test_fault": "The first generated opening omits daytime concentration.",
+  "response_attempts": [
+    {
+      "number": 1,
+      "response_score_out_of_100": 98.24,
+      "issues": [
+        "AI05"
+      ],
+      "AI05": 7,
+      "feedback": {
+        "AI05": {
+          "actual_score": 7,
+          "expected_score": 10,
+          "gap": 3,
+          "reason": "2 of 3 conditions met. Missing daytime concentration.",
+          "corrective_action": "Check the requested task, audience, recipient and setting."
+        }
+      }
+    },
+    {
+      "number": 2,
+      "response_score_out_of_100": 100.0,
+      "issues": [],
+      "AI05": 10,
+      "feedback": {}
+    }
+  ],
+  "response_parameters": {
+    "AI05": {
+      "name": "Relevance",
+      "max_score": 10,
+      "score": 10,
+      "status": "pass",
+      "expected_score": 10,
+      "actual_score": 10,
+      "gap": 0,
+      "initial_score": 7,
+      "initial_gap": 3,
+      "re_evaluated_score": 10,
+      "reason": "The verified wording addresses the requested audience, subject and context.",
+      "corrective_action": "Cover each topic and the setting for the right audience. Include daytime focus when concentration is a concern. For retention ask to check policy.",
+      "initial_reason": "2 of 3 conditions met. Missing daytime concentration."
+    }
+  },
+  "service_parameters": {
+    "A10": {
+      "name": "Completion criteria",
+      "score": 4.0,
+      "max_score": 4,
+      "status": "pass",
+      "by_chapter": {
+        "CH-02": 4,
+        "CH-07": 4,
+        "CH-10": 4,
+        "CH-11": 4
+      },
+      "chapter_gaps": {},
+      "expected_score": 4,
+      "actual_score": 4.0,
+      "gap": 0,
+      "initial_score": 1.0,
+      "initial_gap": 3.0,
+      "re_evaluated_score": 4.0,
+      "reason": "A verified step acknowledges, confirms or records completion or receipt.",
+      "corrective_action": "Identify who acknowledges or records completion."
+    }
+  },
+  "service_example_changes": [
+    {
+      "id": "A10",
+      "chapter": "CH-02",
+      "expected_score": 4,
+      "before": 0,
+      "after": 4,
+      "gap_before": 4,
+      "gap_after": 0,
+      "reason": "0 of 1 conditions met.",
+      "corrective_action": "Identify who acknowledges or records completion."
+    },
+    {
+      "id": "A10",
+      "chapter": "CH-10",
+      "expected_score": 4,
+      "before": 0,
+      "after": 4,
+      "gap_before": 4,
+      "gap_after": 0,
+      "reason": "0 of 1 conditions met.",
+      "corrective_action": "Identify who acknowledges or records completion."
+    },
+    {
+      "id": "A10",
+      "chapter": "CH-11",
+      "expected_score": 4,
+      "before": 0,
+      "after": 4,
+      "gap_before": 4,
+      "gap_after": 0,
+      "reason": "0 of 1 conditions met.",
+      "corrective_action": "Identify who acknowledges or records completion."
+    }
+  ],
+  "professional_review": "pending",
+  "publication": "blocked"
+}

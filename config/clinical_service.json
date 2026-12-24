@@ -1,0 +1,121 @@
+{
+  "name": "Mental health service",
+  "jurisdiction": "International guidance",
+  "approved_source_ids": [],
+  "guidance": {
+    "WHO-SIGNS-2026": {
+      "source_id": "WHO-SUICIDE",
+      "role": "Assessing clinician",
+      "action": "Notice severe mood changes, social withdrawal or statements about ending one's life as possible warning signs.",
+      "sha256": "5273e311e5c81d26c6034251f1f637c4673f2ef193966af7f94ae3512fda4b76"
+    },
+    "WHO-DANGER-2021": {
+      "source_id": "WHO-CAMPAIGN-2021",
+      "role": "First responding clinician",
+      "action": "If you think someone is in immediate danger, contact emergency services now. Stay with the person if safe to do so.",
+      "sha256": "7652a88fc6830485a46baeb71eb650fd438ab698300ee8e6753933980947d299"
+    },
+    "WHO-PFA-14": {
+      "source_id": "WHO-PFA",
+      "role": "Psychiatrist or psychologist",
+      "action": "Avoid pressuring the person to describe what they have been through.",
+      "sha256": "6853aa53a3911a7e0faace489b8dc6899e9cf999f4a6f44d69025ca531df2f4d"
+    },
+    "WHO-SUICIDE-2026": {
+      "source_id": "WHO-SUICIDE",
+      "role": "Referring clinician",
+      "action": "Encourage the person to seek support from a qualified health worker or counsellor.",
+      "sha256": "762319b7c47186fdef179269e431020e928ebf741e40d29d2e3b9c1bb05e15b7"
+    },
+    "WHO-PFA-RETURN": {
+      "source_id": "WHO-PFA-FAC",
+      "role": "Referring clinician",
+      "action": "If the person declines routine support, explain that they can request help later.",
+      "sha256": "f2bc50e41454ccc2a05321eefb73da8482536af7e49a28862b205d8b01a070ea"
+    },
+    "WHO-PFA-PRIVACY": {
+      "source_id": "WHO-PFA-FAC",
+      "role": "Treating clinician",
+      "action": "Respect the person's privacy and keep their account confidential when appropriate.",
+      "sha256": "3f67c4b0ac1f9286a25e7f94b8313f175d74eb9e56225585af2a077d2bc19361"
+    },
+    "WHO-CHECK-IN": {
+      "source_id": "WHO-CAMPAIGN-2021",
+      "role": "Follow-up clinician",
+      "action": "Check in regularly and ask how the person is doing.",
+      "sha256": "37dbf92b8161b16faa24a2437b49f76847f0bb266c48ae25d67ef9827e0d964a"
+    },
+    "WHO-STRESS-ROUTINE": {
+      "source_id": "WHO-STRESS",
+      "role": "Psychiatrist or psychologist",
+      "action": "Discuss how a daily schedule might help the person manage their time.",
+      "sha256": "2957e4ae7a3572b9822270e0ded2028c8c80ac0fa4228b81cb50d0212026f82e"
+    },
+    "WHO-STRESS-SLEEP": {
+      "source_id": "WHO-STRESS",
+      "role": "Psychiatrist or psychologist",
+      "action": "Discuss reducing screen use before sleep if stress is affecting sleep.",
+      "sha256": "5145629d3fbdca246f33cbf1139dc40ad7f5b04f5b88a84ee395d42e781008e5"
+    },
+    "WHO-STRESS-CONNECT": {
+      "source_id": "WHO-STRESS",
+      "role": "Psychiatrist or psychologist",
+      "action": "Discuss sharing concerns and feelings with someone the person trusts.",
+      "sha256": "d660d7fbd428a56af3d062a6c688add284dcb2c52d50ce5971a80df14c924762"
+    },
+    "WHO-PFA-LIMITS": {
+      "source_id": "WHO-PFA-SCOPE",
+      "role": "Intake clinician",
+      "action": "Before providing crisis support, clarify the scope of your role and where your responsibilities end.",
+      "sha256": "aeb386e3757e6c84212d753b5718fe791868d96ff36d1e42587072cc22108a7e"
+    },
+    "WHO-SHIFT-ROLE": {
+      "source_id": "WHO-HANDOVERS",
+      "role": "Receiving clinician",
+      "action": "Tell the person who is responsible for their care on this shift.",
+      "sha256": "811a3f7af612a6d36ac5572a88fe30e863598e141c38559db0e5b3b1d54d556f"
+    },
+    "WHO-SHIFT-READBACK": {
+      "source_id": "WHO-HANDOVERS",
+      "role": "Receiving clinician",
+      "action": "When taking over a shift, confirm receipt by repeating the key points and reading the notes back to the outgoing clinician.",
+      "sha256": "0d736c5127e7df2377d9651bb8808d21a2682c12db1b045a366bb4ff949a8a2a"
+    },
+    "WHO-MH-EXCHANGE": {
+      "source_id": "WHO-MH-RIGHTS",
+      "role": "Treating clinician",
+      "action": "When coordinating care with another health worker, limit the exchange to information needed for continuity of care.",
+      "sha256": "53d27ddebe65f27ce9f3333a688a1cf11dd77be9852021538f39f49f038461f2"
+    },
+    "WHO-MH-ACCESS": {
+      "source_id": "WHO-MH-RIGHTS",
+      "role": "Records lead",
+      "action": "Check that access to medical records is restricted to authorised people who need it for their work.",
+      "sha256": "73df10df6c87d9642379f2bedf5759d6187b0d7b4ceb8ea1d04f8b367def798a"
+    },
+    "WHO-RIGHTS-CORRECTION": {
+      "source_id": "WHO-RIGHTS",
+      "role": "Treating clinician",
+      "action": "Explain that the person can request correction of factual errors in their records.",
+      "sha256": "0bab1bf2f6a5b9a9bff5433ab6fab7ff8c197d339e3fbf719d8609f838013867"
+    },
+    "WHO-RIGHTS-FORMATS": {
+      "source_id": "WHO-RIGHTS",
+      "role": "Clinical supervisor",
+      "action": "Discuss when to offer interpretation or an accessible format to meet a person's communication needs.",
+      "sha256": "987fa82cd1b63c363ce790994ed8e1b502968bfc973c8d328cc364ea5e01e300"
+    },
+    "WHO-SAFETY-TEAM": {
+      "source_id": "WHO-PATIENT-SAFETY",
+      "role": "Clinical supervisor",
+      "action": "Include teamwork and communication skills in staff development.",
+      "sha256": "e248c512af9fd070567e8c93b36c6c9d3ccba2467a66441a337756755493fa71"
+    },
+    "WHO-SAFETY-LEARNING": {
+      "source_id": "WHO-PATIENT-SAFETY",
+      "role": "Clinical governance lead",
+      "action": "Set up a way to report patient safety incidents and use the reports to improve care.",
+      "sha256": "099d4b6898a0aa5574a7501516ca38002dd8cd7facd12d158c5bb99a86a82920"
+    }
+  }
+}

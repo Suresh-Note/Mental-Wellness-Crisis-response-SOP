@@ -1,0 +1,21 @@
+{
+  "organisation": "Willow Practice (fictional)",
+  "jurisdiction": "Willow simulation",
+  "approved": {
+    "CH-07/On-call cover": "06fab75ae8840baacb8017814cbcde9a76abbc4c622aa6af332736b65b5543d2",
+    "CH-07/Escalation if unreachable": "4f1105c7dc5411daa60084bd1b57019c6f83d5c369ff4a778ab2b8a5f24714b6",
+    "CH-05/Emergency route": "1e7f521960635053876fc22de5211a7a1411210b86e5a4d6f8dbb31bd7495dc3",
+    "CH-05/Emergency transfer": "a382d30e535ee9e2e0be1d69b72b28e699c8632afe35f0f62cb869402f3bacd6",
+    "CH-03/Physical symptoms": "a559707dda73756d3a119efa682f7723c29f57376354f988950584e7911e4cd8",
+    "CH-03/Assessment protocol": "1572a0592c56c9692c089b5aca364ba177e9452ad71c0f3df584c5a462a0bb99",
+    "CH-08/Consent and exceptions": "67fe050ac470c4f81d525c9bdeb91fa6284fc884170924b879752210c8cd3631",
+    "CH-09/Record controls": "4646305a1239c3e76b30087067d6f9f74c4b017b10ea5f3aa7bc30aa8a7baf0b",
+    "CH-01/Service scope": "089f6533b2c1e992e9b193d9ad46fb493fe28165df5b01a7b9ceb85d557fc047",
+    "CH-02/Clinical ownership": "4bc7f910bbe00e7a91c3d692df915406523f16ead19c1e33eca5057fe31d9f6a",
+    "CH-06/Referral criteria": "129dfe9c9e140daa9245f365c439b0271d463a6fa8ed9b56c26f5348624f9e3b",
+    "CH-10/Discharge arrangements": "f95bf3fdfeee01663aa708c2186d37604a7970b01cadc0998988c73eabbbfd3d",
+    "CH-10/Follow-up ownership": "622adad3b8cd3f7be1c41a71b43b07f0e0053d8707e86d1a004e5d6989153016",
+    "CH-11/Competency review": "00b43022852793e3ecf75f5523cd4183c82950997dafb488bb85ba3b52d0c755",
+    "CH-12/Clinical governance": "08413066a888fd675f6cc8e4d39837b0cf1cd2e1c4bd2adbffb55db8b71dc2b2"
+  }
+}

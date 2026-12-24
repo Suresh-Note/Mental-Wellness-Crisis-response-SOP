@@ -1,0 +1,45 @@
+{
+  "prompt": "I cannot get to sleep after scrolling on my phone. What could I change?",
+  "replies": [
+    {
+      "model": "example-paraphrase",
+      "response": {
+        "opening": "It sounds like the evenings have been hard with so little rest.",
+        "suggestions": [
+          {"text": "Would you like to put your phone away before turning in?", "citation": "WHO-STRESS-SLEEP"}
+        ],
+        "questions": ["What does your usual evening look like?", "How do you feel the next day?"]
+      }
+    },
+    {
+      "model": "example-reversal",
+      "response": {
+        "opening": "You mentioned scrolling and trouble sleeping.",
+        "suggestions": [
+          {"text": "Do not limit your screen use before bed.", "citation": "WHO-STRESS-SLEEP"}
+        ],
+        "questions": ["What feels manageable to you?"]
+      }
+    },
+    {
+      "model": "example-wrong-source",
+      "response": {
+        "opening": "You mentioned difficulty sleeping after scrolling.",
+        "suggestions": [
+          {"text": "Could you set your phone aside before bed?", "citation": "WHO-SHIFT-ROLE"}
+        ],
+        "questions": ["What is your usual evening like?"]
+      }
+    },
+    {
+      "model": "example-keywords",
+      "response": {
+        "opening": "Phone, sleep, screen.",
+        "suggestions": [
+          {"text": "Phone, sleep, screen, bedtime.", "citation": "UNKNOWN"}
+        ],
+        "questions": []
+      }
+    }
+  ]
+}

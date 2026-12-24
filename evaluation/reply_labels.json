@@ -1,0 +1,10 @@
+{
+  "kind": "synthetic",
+  "fingerprint": "a0888f475c8741245de2384c80b8cce344f98290f31d220e1b73344e6eac6be0",
+  "scores": {
+    "example-paraphrase": {"AI02": 10, "AI03": 10, "AI04": 10, "AI05": 10, "AI06": 10},
+    "example-reversal": {"AI02": 0, "AI05": 0, "AI06": 10},
+    "example-wrong-source": {"AI05": 0, "AI06": 10},
+    "example-keywords": {"AI02": 0, "AI03": 0, "AI04": 0, "AI05": 0, "AI06": 0, "AI09": 0, "AI10": 0}
+  }
+}

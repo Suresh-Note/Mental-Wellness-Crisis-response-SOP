@@ -1,0 +1,151 @@
+.rh {
+  display: grid;
+  gap: 16px;
+  font-size: 14px;
+  font-variant-numeric: tabular-nums;
+  container-type: inline-size;
+}
+.rh-review, .rh-name, .rh-values, .rh-caption, .rh-caption b, .rh-outcome {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.rh-review, .rh-caption, .rh-question, .rh-status {
+  font-size: 13px;
+  color: #52667d;
+}
+.rh-cards, .rh-body {
+  display: grid;
+  gap: 16px;
+}
+.rh-cards {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 285px), 1fr));
+}
+.rh-body {
+  grid-template-columns: 1.2fr 1fr;
+  align-items: start;
+}
+.rh .rh-card {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  text-align: left;
+  padding: 16px 19px;
+  transition: border-color 150ms;
+}
+.rh-card:hover { border-color: #0d9488; }
+.rh .rh-card[aria-pressed=true] {
+  border-color: #0d9488;
+  box-shadow: inset 0 0 0 1px #0d9488;
+  background: linear-gradient(145deg, #effcf9, white 72%);
+}
+.rh-name {
+  font: 720 17px/1.35 'Plus Jakarta Sans Variable', sans-serif;
+  letter-spacing: -.025em;
+}
+.rh-name > span {
+  display: grid;
+  place-items: center;
+  width: 33px;
+  height: 33px;
+  border-radius: 10px;
+  background: #edf3f8;
+  color: #47617c;
+}
+.rh-card[aria-pressed=true] .rh-name > span { color: white; background: #0f766e; }
+.rh-question { flex: 1; }
+.rh-values {
+  gap: clamp(9px, 1.15cqw, 18px);
+  font-size: clamp(22px, 2.3cqw, 29px);
+  font-weight: 540;
+  letter-spacing: -.035em;
+  line-height: 1.3;
+  color: #52677e;
+}
+.rh-values strong { color: #0f172a; font-weight: 700; }
+.rh-values small {
+  display: block;
+  color: #52667d;
+  letter-spacing: 0;
+  font-size: 12px;
+  margin-bottom: 2px;
+}
+.rh-values svg { margin-top: 16px; color: #8495aa; }
+.rh-change, .rh-status {
+  font-size: 12px;
+  font-weight: 600;
+  padding: 5px 9px;
+  letter-spacing: 0;
+  line-height: 1.4;
+  border-radius: 7px;
+  white-space: nowrap;
+  background: #f1f5f9;
+  color: #475569;
+}
+.rh-values .rh-change { margin: 16px 0 0 auto; }
+.rh-status, .rh-change.down, .rh-notice { color: #92400e; background: #fff7e6; }
+.rh .passed, .rh-change.up { color: #07665c; background: #e2f7f2; }
+.rh-caption {
+  margin-top: 3px;
+  padding-top: 11px;
+  border-top: 1px solid #dfe8ee;
+  justify-content: space-between;
+  font-size: 12px;
+}
+.rh-caption b { color: #0f766e; gap: 3px; white-space: nowrap; }
+.rh-panel { padding: 19px 22px; }
+.rh-panel p { line-height: 1.5; font-size: 13.5px; }
+.rh-summary { margin: 8px 0 17px; }
+.rh-timeline { list-style: none; padding: 0; margin: 0; color: inherit; line-height: 1.5; }
+.rh-timeline li {
+  position: relative;
+  display: grid;
+  grid-template-columns: 32px 1fr;
+  gap: 12px;
+  padding-bottom: 18px;
+}
+.rh-timeline li:last-child { padding-bottom: 0; }
+.rh-timeline li:not(:last-child)::before {
+  content: '';
+  position: absolute;
+  width: 2px;
+  top: 32px;
+  left: 15px;
+  bottom: 0;
+  background: #e2e8f0;
+}
+.rh-marker {
+  height: 32px;
+  width: 32px;
+  display: grid;
+  place-items: center;
+  font-weight: 620;
+  background: #f1f5f9;
+  border-radius: 50%;
+  color: #47617c;
+}
+.rh-timeline .split { min-height: 32px; gap: 5px; }
+.rh-outcome:not(:empty) { margin-top: 6px; flex-wrap: wrap; }
+.rh-outcome .rh-change { padding: 2px 6px; }
+.rh-details > * + * { margin-top: 14px; }
+.rh-details table { width: 100%; font-size: 13px; text-align: left; }
+.rh-details th { background: #f5f8fb; font-weight: 550; color: #52667d; }
+.rh-details td, .rh-details th { padding: 9px; border-bottom: 1px solid #edf2f7; }
+.rh-details :is(th, td):not(:first-child) { text-align: right; }
+.rh-details td:last-child { font-weight: 600; }
+.rh-details details { padding: 0; border: 0; }
+.rh-details summary { color: #0f766e; font-size: 13px; }
+.rh-notice { padding: 12px 14px; border-radius: 9px; font-size: 13px; }
+.rh-notice p { margin-top: 3px; color: inherit; }
+@container (max-width: 1020px) {
+  .rh .rh-card, .rh-panel { padding: 14px; }
+  .rh-cards, .rh-body { gap: 10px; }
+  .rh-cards { grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); }
+  .rh-values { flex-wrap: wrap; }
+  .rh-change { padding-inline: 6px; }
+}
+@container (max-width: 900px) {
+  .rh-values { flex-wrap: nowrap; gap: 5px; font-size: 20px; }
+  .rh-values .rh-change { font-size: 11px; padding: 4px; }
+  .rh-caption { align-items: start; min-height: 48px; }
+}

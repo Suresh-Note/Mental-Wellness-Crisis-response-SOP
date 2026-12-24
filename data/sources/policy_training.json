@@ -1,0 +1,526 @@
+[
+  {
+    "topic": "CH-07/On-call cover",
+    "version": "2.0",
+    "approval": "Fictional training record POL-01",
+    "approved_on": "2026-01-02",
+    "source": {
+      "id": "SIM-POL-01",
+      "authority": "Willow Practice (fictional)",
+      "title": "Training only - On-call cover v2.0",
+      "date": "2026-01-01",
+      "jurisdiction": "Willow simulation",
+      "url": "https://willow.example.invalid/training/POL-01",
+      "valid_until": "2030-12-31"
+    },
+    "passage": {
+      "id": "SIM-POL-01-CLAUSE",
+      "source_id": "SIM-POL-01",
+      "locator": "Section 1, paragraph 1",
+      "procedure": {
+        "role": "On-call supervisor"
+      },
+      "workflow": {
+        "when": "Check cover at every shift change and whenever the duty roster changes.",
+        "steps": [
+          "Check the practice rota with the on-call supervisor and confirm who covers the site as primary clinician and backup for this shift.",
+          "Test the approved secure channel without sending any personal information.",
+          "Ask the incoming clinician to repeat outstanding tasks and confirm acceptance before the outgoing clinician leaves."
+        ],
+        "exception": "If the primary clinician is unavailable, ask the backup to acknowledge the handover. Report any uncovered shift to the on-call supervisor.",
+        "record": "Log the roster version, contact attempts, acknowledgement time and any gaps in cover.",
+        "complete_when": "Close the handover when a named duty role has accepted every open task and the team knows how to reach that role."
+      }
+    }
+  },
+  {
+    "topic": "CH-07/Escalation if unreachable",
+    "version": "2.0",
+    "approval": "Fictional training record POL-02",
+    "approved_on": "2026-01-02",
+    "source": {
+      "id": "SIM-POL-02",
+      "authority": "Willow Practice (fictional)",
+      "title": "Training only - Escalation if unreachable v2.0",
+      "date": "2026-01-01",
+      "jurisdiction": "Willow simulation",
+      "url": "https://willow.example.invalid/training/POL-02",
+      "valid_until": "2030-12-31"
+    },
+    "passage": {
+      "id": "SIM-POL-02-CLAUSE",
+      "source_id": "SIM-POL-02",
+      "locator": "Section 2, paragraph 1",
+      "procedure": {
+        "role": "Duty clinician"
+      },
+      "workflow": {
+        "when": "Use this process when a person misses an agreed check-in or cannot be reached.",
+        "steps": [
+          "Review the agreed contact plan, last check-in and outstanding safety concerns with the on-call supervisor.",
+          "Check which channels, times and messages the person authorised before trying again.",
+          "Use the agreed contact route and protect confidential information in any message.",
+          "Ask the supervisor to decide who will try next and when to reassess the situation."
+        ],
+        "exception": "If there is immediate danger, contact local emergency services immediately. If contact permissions are unclear, pause routine outreach and ask the supervisor to review them.",
+        "record": "Record the time, approved channel, outcome of each attempt and the next decision point in the secure record.",
+        "complete_when": "Keep the task open until contact is restored or the supervisor confirms and assigns an alternative plan."
+      }
+    }
+  },
+  {
+    "topic": "CH-05/Emergency route",
+    "version": "2.0",
+    "approval": "Fictional training record POL-03",
+    "approved_on": "2026-01-02",
+    "source": {
+      "id": "SIM-POL-03",
+      "authority": "Willow Practice (fictional)",
+      "title": "Training only - Emergency route v2.0",
+      "date": "2026-01-01",
+      "jurisdiction": "Willow simulation",
+      "url": "https://willow.example.invalid/training/POL-03",
+      "valid_until": "2030-12-31"
+    },
+    "passage": {
+      "id": "SIM-POL-03-CLAUSE",
+      "source_id": "SIM-POL-03",
+      "locator": "Section 3, paragraph 1",
+      "procedure": {
+        "role": "Emergency coordinator"
+      },
+      "workflow": {
+        "when": "For this exercise, use the verified emergency contact assigned to the emergency services role in the drill directory.",
+        "steps": [
+          "Check the simulated site and hours with the emergency coordinator and use only the exercise channel.",
+          "For a remote exercise, confirm the fictional location and repeat it to the responder.",
+          "Ask a colleague to coordinate access and confirm which responder has accepted the request.",
+          "At shift change, check the directory issuer, hours, last verification date and backup route for every site."
+        ],
+        "exception": "If the drill directory is unavailable, use the backup drill desk and report the access failure to the coordinator.",
+        "record": "Record the site, time, route, receiving role and any unresolved access issue in the secure incident log.",
+        "complete_when": "Confirm that the responder has received the request and that someone remains responsible for the handover."
+      }
+    }
+  },
+  {
+    "topic": "CH-05/Emergency transfer",
+    "version": "2.0",
+    "approval": "Fictional training record POL-04",
+    "approved_on": "2026-01-02",
+    "source": {
+      "id": "SIM-POL-04",
+      "authority": "Willow Practice (fictional)",
+      "title": "Training only - Emergency transfer v2.0",
+      "date": "2026-01-01",
+      "jurisdiction": "Willow simulation",
+      "url": "https://willow.example.invalid/training/POL-04",
+      "valid_until": "2030-12-31"
+    },
+    "passage": {
+      "id": "SIM-POL-04-CLAUSE",
+      "source_id": "SIM-POL-04",
+      "locator": "Section 4, paragraph 1",
+      "procedure": {
+        "role": "First responding clinician"
+      },
+      "workflow": {
+        "when": "In immediate danger, contact emergency services now and coordinate transfer with the receiving team.",
+        "steps": [
+          "Identify the sending clinician and receiving team in the simulation and use the secure exercise channel for transfer.",
+          "Share only essential information about the current concern, actions already taken and outstanding needs.",
+          "Ask the receiving clinician to repeat the priority actions, confirm receipt and explicitly accept responsibility.",
+          "Keep the sending clinician responsible until acceptance is confirmed."
+        ],
+        "exception": "If acceptance is delayed or declined, activate the transfer contingency procedure and alert the duty lead without delaying emergency assistance.",
+        "record": "Record the time, receiving role, agreed tasks, outstanding concerns and any change of destination.",
+        "complete_when": "Complete the transfer only after the receiving team acknowledges responsibility and each outstanding task has an owner."
+      }
+    }
+  },
+  {
+    "topic": "CH-03/Physical symptoms",
+    "version": "2.0",
+    "approval": "Fictional training record POL-05",
+    "approved_on": "2026-01-02",
+    "source": {
+      "id": "SIM-POL-05",
+      "authority": "Willow Practice (fictional)",
+      "title": "Training only - Physical symptoms v2.0",
+      "date": "2026-01-01",
+      "jurisdiction": "Willow simulation",
+      "url": "https://willow.example.invalid/training/POL-05",
+      "valid_until": "2030-12-31"
+    },
+    "passage": {
+      "id": "SIM-POL-05-CLAUSE",
+      "source_id": "SIM-POL-05",
+      "locator": "Section 5, paragraph 1",
+      "procedure": {
+        "role": "Intake clinician"
+      },
+      "workflow": {
+        "when": "When a person reports a physical symptom, consider it separately from their account of emotional distress.",
+        "steps": [
+          "Check for immediate danger first and contact local emergency services immediately in an emergency.",
+          "Ask what changed, when it began and how it affects everyday activities. Distinguish reported symptoms from direct observations.",
+          "Request a medical assessment from the qualified duty clinician through the signed escalation pathway and confirm receipt.",
+          "Check that the receiving service has received the request and explain the next step to the person."
+        ],
+        "exception": "If the referral is declined or unconfirmed, ask the duty clinician to review the situation and arrange an alternative route.",
+        "record": "Document the person's account, observations, escalation decisions, receiving role and review time.",
+        "complete_when": "Keep responsibility assigned until a qualified clinician confirms receipt and agrees who will follow up."
+      }
+    }
+  },
+  {
+    "topic": "CH-03/Assessment protocol",
+    "version": "2.0",
+    "approval": "Fictional training record POL-06",
+    "approved_on": "2026-01-02",
+    "source": {
+      "id": "SIM-POL-06",
+      "authority": "Willow Practice (fictional)",
+      "title": "Training only - Assessment protocol v2.0",
+      "date": "2026-01-01",
+      "jurisdiction": "Willow simulation",
+      "url": "https://willow.example.invalid/training/POL-06",
+      "valid_until": "2030-12-31"
+    },
+    "passage": {
+      "id": "SIM-POL-06-CLAUSE",
+      "source_id": "SIM-POL-06",
+      "locator": "Section 6, paragraph 1",
+      "procedure": {
+        "role": "Supervising clinician"
+      },
+      "workflow": {
+        "when": "Use this assessment at intake or when the person reports a change in their circumstances.",
+        "steps": [
+          "Ask what matters most to the person, when the difficulty began and what has changed since then.",
+          "Explore sleep, concentration and daily functioning using a recent example from work, study or home.",
+          "Ask about relevant history, existing support, safety concerns and what has helped so far.",
+          "Summarise what you heard in plain language, invite corrections and agree one priority and a way to review progress."
+        ],
+        "exception": "If immediate danger emerges, switch to the emergency procedure. If information is incomplete, mark the uncertainty and identify who will clarify it.",
+        "record": "Use the secure assessment form to record the account, observations and interpretation separately. Compare any AI summary with the original account.",
+        "complete_when": "Close the exercise after the supervisor and assigned clinician review the plan, unresolved questions and the next responsible role."
+      }
+    }
+  },
+  {
+    "topic": "CH-08/Consent and exceptions",
+    "version": "2.0",
+    "approval": "Fictional training record POL-07",
+    "approved_on": "2026-01-02",
+    "source": {
+      "id": "SIM-POL-07",
+      "authority": "Willow Practice (fictional)",
+      "title": "Training only - Consent and exceptions v2.0",
+      "date": "2026-01-01",
+      "jurisdiction": "Willow simulation",
+      "url": "https://willow.example.invalid/training/POL-07",
+      "valid_until": "2030-12-31"
+    },
+    "passage": {
+      "id": "SIM-POL-07-CLAUSE",
+      "source_id": "SIM-POL-07",
+      "locator": "Section 7, paragraph 1",
+      "procedure": {
+        "role": "Privacy officer"
+      },
+      "workflow": {
+        "when": "Check the basis for disclosure whenever someone requests information or the person changes their consent.",
+        "steps": [
+          "Confirm the requester's identity, authority, purpose and the specific information requested using an approved channel.",
+          "Explain confidentiality limits in accessible language and check what the person understands and permits.",
+          "Ask the privacy officer to check consent, any withdrawal, the authorised recipient and the permitted scope for the exercise.",
+          "Release only permitted information through the approved secure channel after verifying the destination."
+        ],
+        "exception": "If capacity, safeguarding or an exception is in question, pause routine disclosure and refer to the privacy lead. Use the approved emergency process for urgent exceptions.",
+        "record": "Record the request, basis, consent decision, reviewer, information released or withheld and the reason. Keep personal details out of the AI workspace.",
+        "complete_when": "Close the request when the decision has been communicated through the authorised route and any further review has an owner."
+      }
+    }
+  },
+  {
+    "topic": "CH-09/Record controls",
+    "version": "2.0",
+    "approval": "Fictional training record POL-08",
+    "approved_on": "2026-01-02",
+    "source": {
+      "id": "SIM-POL-08",
+      "authority": "Willow Practice (fictional)",
+      "title": "Training only - Record controls v2.0",
+      "date": "2026-01-01",
+      "jurisdiction": "Willow simulation",
+      "url": "https://willow.example.invalid/training/POL-08",
+      "valid_until": "2030-12-31"
+    },
+    "passage": {
+      "id": "SIM-POL-08-CLAUSE",
+      "source_id": "SIM-POL-08",
+      "locator": "Section 8, paragraph 1",
+      "procedure": {
+        "role": "Records officer"
+      },
+      "workflow": {
+        "when": "Check record controls before granting access, making a correction, transferring a file or disposing of a record.",
+        "steps": [
+          "Verify identity, authorised role, purpose and the minimum access needed for the specific record.",
+          "Use the secure practice record and test transfer channel. Check delivery with the authorised recipient.",
+          "Route corrections to the records lead and preserve the original entry, amendment date and reason.",
+          "Check the retention schedule for the record type and obtain documented disposal authorisation before deletion."
+        ],
+        "exception": "If a hold applies, suspend disposal. If access appears unauthorised, stop the transfer and refer it to the privacy lead for review.",
+        "record": "Log the request, access decision, reviewer, changes and any hold or disposal decision in the secure audit trail.",
+        "complete_when": "Confirm that the access or correction matches the decision and that any unresolved restriction has a review date."
+      }
+    }
+  },
+  {
+    "topic": "CH-01/Service scope",
+    "version": "2.0",
+    "approval": "Fictional training record POL-09",
+    "approved_on": "2026-01-02",
+    "source": {
+      "id": "SIM-POL-09",
+      "authority": "Willow Practice (fictional)",
+      "title": "Training only - Service scope v2.0",
+      "date": "2026-01-01",
+      "jurisdiction": "Willow simulation",
+      "url": "https://willow.example.invalid/training/POL-09",
+      "valid_until": "2030-12-31"
+    },
+    "passage": {
+      "id": "SIM-POL-09-CLAUSE",
+      "source_id": "SIM-POL-09",
+      "locator": "Section 9, paragraph 1",
+      "procedure": {
+        "role": "Intake supervisor"
+      },
+      "workflow": {
+        "when": "Check service scope at intake and whenever a new request falls outside the agreed plan.",
+        "steps": [
+          "Clarify the person's request, preferred communication format and the decision they need help with.",
+          "Assign intake to the supervised intake clinician after checking credentials and practice permissions with the supervisor.",
+          "Assign psychological assessment, therapy and counselling only to qualified practitioners acting within their approved scope.",
+          "Route medical and medication questions to an authorised medical professional. A qualified professional reviews all AI-assisted drafts and makes clinical decisions."
+        ],
+        "exception": "If the request exceeds available expertise, ask the supervisor to arrange an alternative service and explain the handover to the person.",
+        "record": "Record the request, scope check, assigned role, supervision needs and any referral in the secure intake record.",
+        "complete_when": "Confirm the receiving professional has accepted the task and the person understands who is responsible for the next contact."
+      }
+    }
+  },
+  {
+    "topic": "CH-02/Clinical ownership",
+    "version": "2.0",
+    "approval": "Fictional training record POL-10",
+    "approved_on": "2026-01-02",
+    "source": {
+      "id": "SIM-POL-10",
+      "authority": "Willow Practice (fictional)",
+      "title": "Training only - Clinical ownership v2.0",
+      "date": "2026-01-01",
+      "jurisdiction": "Willow simulation",
+      "url": "https://willow.example.invalid/training/POL-10",
+      "valid_until": "2030-12-31"
+    },
+    "passage": {
+      "id": "SIM-POL-10-CLAUSE",
+      "source_id": "SIM-POL-10",
+      "locator": "Section 10, paragraph 1",
+      "procedure": {
+        "role": "Clinical lead"
+      },
+      "workflow": {
+        "when": "Name the responsible clinician at intake and check ownership at every change of shift, team or setting.",
+        "steps": [
+          "Use the practice handover log to confirm the incoming clinician's role and secure contact channel.",
+          "Summarise current concerns, agreed actions, relevant preferences, deadlines and what is still uncertain.",
+          "Ask the receiver to repeat priority actions, clarify differences and explicitly acknowledge responsibility.",
+          "Tell the person which team will follow up and how to reach it through the agreed route."
+        ],
+        "exception": "If acceptance is unavailable, the outgoing clinician remains responsible and escalates the gap to the duty lead for alternative cover.",
+        "record": "Record the handover time, sending and receiving roles, acknowledgement and outstanding tasks with due dates.",
+        "complete_when": "Close the handover only after the receiver confirms each task and the record shows who is responsible."
+      }
+    }
+  },
+  {
+    "topic": "CH-06/Referral criteria",
+    "version": "2.0",
+    "approval": "Fictional training record POL-11",
+    "approved_on": "2026-01-02",
+    "source": {
+      "id": "SIM-POL-11",
+      "authority": "Willow Practice (fictional)",
+      "title": "Training only - Referral criteria v2.0",
+      "date": "2026-01-01",
+      "jurisdiction": "Willow simulation",
+      "url": "https://willow.example.invalid/training/POL-11",
+      "valid_until": "2030-12-31"
+    },
+    "passage": {
+      "id": "SIM-POL-11-CLAUSE",
+      "source_id": "SIM-POL-11",
+      "locator": "Section 11, paragraph 1",
+      "procedure": {
+        "role": "Referral coordinator"
+      },
+      "workflow": {
+        "when": "Consider a referral when the person requests specialist support or their needs exceed the service's scope.",
+        "steps": [
+          "Discuss the reason for referral, available options, preferences and practical barriers with the person.",
+          "Have the coordinator confirm eligibility, urgency and accessibility with the qualified receiving team in the exercise.",
+          "Confirm authority to share information and send only the agreed details through the secure referral channel.",
+          "Check receipt and acceptance separately. Explain who will provide support while the referral is pending."
+        ],
+        "exception": "If the referral is declined or unanswered, return it to the referring clinician to discuss alternatives and agree a review date.",
+        "record": "Record the person's decision, receiving service, outstanding barriers, next contact and responsible clinician.",
+        "complete_when": "Keep the referral open until the receiving team accepts it or the person and clinician agree a documented alternative."
+      }
+    }
+  },
+  {
+    "topic": "CH-10/Discharge arrangements",
+    "version": "2.0",
+    "approval": "Fictional training record POL-12",
+    "approved_on": "2026-01-02",
+    "source": {
+      "id": "SIM-POL-12",
+      "authority": "Willow Practice (fictional)",
+      "title": "Training only - Discharge arrangements v2.0",
+      "date": "2026-01-01",
+      "jurisdiction": "Willow simulation",
+      "url": "https://willow.example.invalid/training/POL-12",
+      "valid_until": "2030-12-31"
+    },
+    "passage": {
+      "id": "SIM-POL-12-CLAUSE",
+      "source_id": "SIM-POL-12",
+      "locator": "Section 12, paragraph 1",
+      "procedure": {
+        "role": "Discharge coordinator"
+      },
+      "workflow": {
+        "when": "Start discharge planning before the agreed end of care or a change of service.",
+        "steps": [
+          "Review the care summary, outstanding assessments, agreed goals and remaining concerns with the person.",
+          "Agree how to request further support, what to do in an emergency and when follow-up will take place.",
+          "Check understanding by inviting the person to describe the next steps. Provide a copy in their preferred accessible format.",
+          "Check authorised recipients and use the practice handover channel to send the plan securely and document receipt."
+        ],
+        "exception": "If a task has no owner or the receiving team cannot confirm arrangements, refer the gap to the responsible clinician before closing the plan.",
+        "record": "Record the plan version, agreed recipients, delivery method, receipt and named owner for each outstanding task.",
+        "complete_when": "Complete the handover when the person has the plan and the follow-up clinician accepts the remaining actions."
+      }
+    }
+  },
+  {
+    "topic": "CH-10/Follow-up ownership",
+    "version": "2.0",
+    "approval": "Fictional training record POL-13",
+    "approved_on": "2026-01-02",
+    "source": {
+      "id": "SIM-POL-13",
+      "authority": "Willow Practice (fictional)",
+      "title": "Training only - Follow-up ownership v2.0",
+      "date": "2026-01-01",
+      "jurisdiction": "Willow simulation",
+      "url": "https://willow.example.invalid/training/POL-13",
+      "valid_until": "2030-12-31"
+    },
+    "passage": {
+      "id": "SIM-POL-13-CLAUSE",
+      "source_id": "SIM-POL-13",
+      "locator": "Section 13, paragraph 1",
+      "procedure": {
+        "role": "Follow-up clinician"
+      },
+      "workflow": {
+        "when": "Agree follow-up before ending a consultation, after a referral or when the care plan changes.",
+        "steps": [
+          "Choose one change the person would like to review and ask how they would recognise progress in daily life.",
+          "Agree the appointment, accessible contact method, backup arrangement and who will initiate contact.",
+          "Explain how to request earlier support and check that the person understands the plan.",
+          "At the next contact, compare progress with the agreed goal, discuss barriers and decide together whether to adjust the plan."
+        ],
+        "exception": "If contact is missed, ask the duty supervisor to review the agreed plan and record the next authorised action.",
+        "record": "Record the agreed goal, next contact, responsible clinician, changes since the last review and any outstanding questions.",
+        "complete_when": "Confirm that the follow-up clinician accepts responsibility and that the person knows how and when the next review will happen."
+      }
+    }
+  },
+  {
+    "topic": "CH-11/Competency review",
+    "version": "2.0",
+    "approval": "Fictional training record POL-14",
+    "approved_on": "2026-01-02",
+    "source": {
+      "id": "SIM-POL-14",
+      "authority": "Willow Practice (fictional)",
+      "title": "Training only - Competency review v2.0",
+      "date": "2026-01-01",
+      "jurisdiction": "Willow simulation",
+      "url": "https://willow.example.invalid/training/POL-14",
+      "valid_until": "2030-12-31"
+    },
+    "passage": {
+      "id": "SIM-POL-14-CLAUSE",
+      "source_id": "SIM-POL-14",
+      "locator": "Section 14, paragraph 1",
+      "procedure": {
+        "role": "Training supervisor"
+      },
+      "workflow": {
+        "when": "Review competence before independent duties, after a procedure changes or when a gap is identified.",
+        "steps": [
+          "Use the practice observation form to assess crisis recognition, emergency escalation, referral and a simulated handover.",
+          "Observe the practitioner explain consent and confidentiality, adapt communication to language and accessibility needs and check understanding.",
+          "Ask the practitioner to document the encounter, identify an unsupported AI suggestion and locate the correct procedure.",
+          "Compare observed actions with the criteria and give specific feedback on what to practise next."
+        ],
+        "exception": "If an essential skill is missed, arrange supervised practice and a refresher before repeating the observation.",
+        "record": "Record the exercise, assessor, observed skills, gaps, supervision arrangements and reassessment date.",
+        "complete_when": "Sign off only when the assessor has observed all required skills and documented the outcome."
+      }
+    }
+  },
+  {
+    "topic": "CH-12/Clinical governance",
+    "version": "2.0",
+    "approval": "Fictional training record POL-15",
+    "approved_on": "2026-01-02",
+    "source": {
+      "id": "SIM-POL-15",
+      "authority": "Willow Practice (fictional)",
+      "title": "Training only - Clinical governance v2.0",
+      "date": "2026-01-01",
+      "jurisdiction": "Willow simulation",
+      "url": "https://willow.example.invalid/training/POL-15",
+      "valid_until": "2030-12-31"
+    },
+    "passage": {
+      "id": "SIM-POL-15-CLAUSE",
+      "source_id": "SIM-POL-15",
+      "locator": "Section 15, paragraph 1",
+      "procedure": {
+        "role": "Clinical governance lead"
+      },
+      "workflow": {
+        "when": "Review practice procedures after a guidance change, a reported service issue or a scheduled review request.",
+        "steps": [
+          "Compare the current version with its sources, identify affected procedures and assign each change to an owner.",
+          "Ask the clinical lead to review changes and test the revised steps against a fictional case.",
+          "Ask the clinical director to approve revisions after professional review and completion of all mandatory checks.",
+          "Withdraw superseded copies, notify affected teams and check that staff can find the current version."
+        ],
+        "exception": "If evidence conflicts or approval is missing, hold the revision and refer the issue to the governance lead for a documented decision.",
+        "record": "Record the approved version, effective date, sources and change history in the practice register. Set the next review date within 12 months of approval.",
+        "complete_when": "Close the revision after the authorised version is available at each service point and outstanding issues have owners."
+      }
+    }
+  }
+]

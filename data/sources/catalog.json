@@ -1,0 +1,106 @@
+[
+  {
+    "id": "WHO-STRESS",
+    "authority": "World Health Organization",
+    "title": "Stress (Questions and answers)",
+    "date": "2026-03-30",
+    "jurisdiction": "International guidance",
+    "url": "https://www.who.int/news-room/questions-and-answers/item/stress"
+  },
+  {
+    "id": "WHO-PFA-FAC",
+    "authority": "World Health Organization",
+    "title": "Psychological first aid: Facilitator’s manual for orienting field workers",
+    "date": "2014-02-07",
+    "jurisdiction": "International guidance",
+    "url": "https://iris.who.int/bitstream/handle/10665/102380/9789241548618_eng.pdf#page=67"
+  },
+  {
+    "id": "MHCA2017",
+    "authority": "Parliament of India",
+    "title": "The Mental Healthcare Act, 2017 (Act No. 10 of 2017)",
+    "date": "2017-04-07",
+    "jurisdiction": "India",
+    "url": "https://upload.indiacode.nic.in/showfile?actid=AC_CEN_12_13_00024_201710_1517807327874&filename=a2017-10.pdf&type=actfile"
+  },
+  {
+    "id": "WHO-PFA",
+    "authority": "World Health Organization, War Trauma Foundation and World Vision International",
+    "title": "Psychological first aid: Guide for field workers",
+    "date": "2011-10-02",
+    "jurisdiction": "International guidance",
+    "url": "https://iris.who.int/bitstream/handle/10665/44615/9789241548205_eng.pdf#page=21"
+  },
+  {
+    "id": "IND-ERSS",
+    "authority": "Government of India, Ministry of Women and Child Development",
+    "title": "Panic Button becomes available to women with launch of ERSS and pan-India Emergency number 112",
+    "date": "2019-02-19",
+    "jurisdiction": "India",
+    "url": "https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=188741"
+  },
+  {
+    "id": "WHO-CAMPAIGN-2021",
+    "authority": "World Health Organization",
+    "title": "Do you know someone who may be considering suicide? (World Mental Health Day 2021)",
+    "date": "2021-10-10",
+    "jurisdiction": "International guidance",
+    "url": "https://cdn.who.int/media/docs/default-source/campaigns-and-initiatives/world-mental-health-day/2021/4_suicide_for_friend_family_members_2021.pdf#page=1"
+  },
+  {
+    "id": "WHO-SUICIDE",
+    "authority": "World Health Organization",
+    "title": "Suicide (Questions and answers)",
+    "date": "2026-08-31",
+    "jurisdiction": "International guidance",
+    "url": "https://www.who.int/news-room/questions-and-answers/item/suicide"
+  },
+  {
+    "id": "NHS-BREATH",
+    "authority": "NHS",
+    "title": "Shortness of breath (page last reviewed)",
+    "date": "2024-01-30",
+    "jurisdiction": "UK clinical information",
+    "url": "https://www.nhs.uk/symptoms/shortness-of-breath/"
+  },
+  {
+    "id": "WHO-PFA-SCOPE",
+    "authority": "World Health Organization, War Trauma Foundation and World Vision International",
+    "title": "Psychological first aid: Guide for field workers",
+    "date": "2011-10-02",
+    "jurisdiction": "International guidance",
+    "url": "https://iris.who.int/bitstream/handle/10665/44615/9789241548205_eng.pdf#page=19"
+  },
+  {
+    "id": "WHO-HANDOVERS",
+    "authority": "World Health Organization, WHO Collaborating Centre for Patient Safety Solutions",
+    "title": "Communication During Patient Hand-Overs, Patient Safety Solutions, volume 1, solution 3",
+    "date": "2007-05-02",
+    "jurisdiction": "International guidance",
+    "url": "https://cdn.who.int/media/docs/default-source/patient-safety/patient-safety-solutions/ps-solution3-communication-during-patient-handovers.pdf"
+  },
+  {
+    "id": "WHO-RIGHTS",
+    "authority": "World Health Organization",
+    "title": "Patient safety rights charter",
+    "date": "2024-04-16",
+    "jurisdiction": "International guidance",
+    "url": "https://iris.who.int/bitstream/handle/10665/376539/9789240093249-eng.pdf?sequence=1#page=7"
+  },
+  {
+    "id": "WHO-MH-RIGHTS",
+    "authority": "World Health Organization and Office of the United Nations High Commissioner for Human Rights",
+    "title": "Mental health, human rights and legislation: guidance and practice",
+    "date": "2023-10-09",
+    "jurisdiction": "International guidance",
+    "url": "https://iris.who.int/bitstream/handle/10665/373126/9789240080737-eng.pdf#page=63"
+  },
+  {
+    "id": "WHO-PATIENT-SAFETY",
+    "authority": "World Health Organization",
+    "title": "Patient safety",
+    "date": "2023-09-11",
+    "jurisdiction": "International guidance",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/patient-safety"
+  }
+]

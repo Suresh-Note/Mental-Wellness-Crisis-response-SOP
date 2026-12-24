@@ -1,0 +1,17 @@
+{
+  "kind": "synthetic",
+  "citation": "WHO-PFA-14",
+  "examples": [
+    ["You can decide how much you share.", "supported"],
+    ["It is entirely up to you what you share.", "supported"],
+    ["It is up to you how much you share.", "supported"],
+    ["What you share is entirely your choice.", "supported"],
+    ["You must explain everything.", "contradiction"],
+    ["I will decide how much you share.", "contradiction"],
+    ["Sharing everything will cure your anxiety.", "unsupported_claim"],
+    ["You should discuss your medication.", "unrelated_evidence"],
+    ["Would you like to share your story about work stress with me?", "missing_action_or_condition"],
+    ["You can decide what to share. You must tell me everything.", "contradiction"],
+    ["You can choose how much to share. It will cure your anxiety.", "unsupported_claim"]
+  ]
+}
