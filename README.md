@@ -23,8 +23,8 @@ fallbacks. To retry just the failed guides of a current hosted draft, run
 `python -m sop_pipeline retry-guides RUN_DIRECTORY`. This uses provider quota,
 preserves the original report and creates a new draft. See the [operator manual](docs/operator_manual.md).
 
-For a second opinion, use **Export reports → Independent SOP audit → Audit JSON · No scores**.
-Select all twelve chapters or one at a time. Share only authorised fictional material.
+Under **Export reports**, choose **SOP · PDF** for reading or **Audit JSON · 12 chapters · No scores**
+for independent review. The JSON includes all twelve chapters in one file. Share only authorised fictional material.
 
 **Quality audit** shows 15 criteria for the reply, 42 for the service SOP and 15 pipeline
 diagnostics. Open a row to see the scoring rule. Factual accuracy and empathy await
@@ -49,8 +49,7 @@ above 95 still requires every critical check to pass. A local template repair
 has its own `controlled_repair_score` and earns no credit for the original writer.
 The [comparison guide](docs/operator_manual.md#compare-model-replies) explains the JSON
 format, optional semantic review and synthetic labels. New clinical runs store the
-scorecard in `review_summary.json` under `audit.scorecard`. Download **Scorecard · JSON**
-for a compact copy. To rescore an existing run offline, use
+scorecard in `review_summary.json` under `audit.scorecard`. To rescore an existing run offline, use
 `python -m sop_pipeline scores RUN_DIRECTORY --output scores.json`. See the
 [example score sheet](evaluation/llm_parameter_scores.json),
 [simulated repair trace](evaluation/repair_example.json) and

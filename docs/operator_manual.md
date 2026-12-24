@@ -182,19 +182,20 @@ review instead of its original draft. Scores concern the document only.
 
 Open **Saved reports** to revisit a verified bundle. With the export directory present,
 the server compares all four files to the local SQLite archive before displaying the run.
-A mismatch blocks downloads. **Export reports** offers PDF, Markdown and JSON files for a clinical consultation.
+A mismatch blocks downloads. Choose **SOP · PDF** under **Export reports** for a readable copy of the manual.
 
 ### Independent review of the manual
 
-Open **Independent SOP audit** and choose **Audit JSON · No scores**. This file
+For a current 12-chapter run, choose **Export reports → Audit JSON · 12 chapters · No scores**.
+One file contains all 12 chapters. It
 contains the visible guide points, purposes, section questions, procedures,
 source metadata and a single SOP rubric. It omits writer identities, original
 intake, scores, review decisions and internal requests. Policies and excerpts
 remain visible. Only share fictional material you are permitted to disclose.
 
 Ask each reviewer to list the chapter IDs and confirm the end marker first.
-If a reviewer sees fewer chapters, use the selector to download each chapter
-separately. Keep one result per chapter and check. Compare only reviews of the
+If a reviewer sees fewer chapters, mark the review incomplete. Keep one
+result per chapter and check. Compare only reviews of the
 same scope and fingerprint. A partial review cannot establish the total.
 The file includes 84 underlying SOP checks grouped into seven weighted categories.
 The 15 reply criteria and 20 internal guards evaluate a different part of the
@@ -231,9 +232,9 @@ the new requests under `guide_repair`, then saves a separate draft. If the
 evidence, local model configuration or audit rules changed, start a fresh run.
 Reviewed drafts cannot use this command.
 
-### Other downloads
+### Internal reports
 
-- **SOP · JSON (12 chapters)** downloads `sop_manual.json`. The `chapters` array preserves
+- The API report `sop_manual.json` includes scores. Its `chapters` array preserves
   the full viewer order even when **Related to case** is on. Each chapter groups its
   reading guide, scores, review question, procedures, policy details and citations.
   Read `reading_guide.case_lead` for the opening action and `reading_guide.points`
@@ -241,7 +242,7 @@ Reviewed drafts cannot use this command.
   The guide includes its origin and, if relevant, a fallback reason or the writer
   and reviewer model IDs. The joined text remains in `reading_guide.paragraphs`. Withheld guides
   contain only their status. Archived runs marked `current: false` need a fresh review.
-- **Run log · JSON** downloads the original `review_summary.json`. It includes the synthetic
+- The original `review_summary.json` includes the synthetic
   input and internal decisions, including candidates that may be withheld from the draft.
 
 ## Reproduce an outcome
@@ -421,8 +422,8 @@ eligible uncertain wording. Publication remains blocked. Use only fictional case
 
 ### How to read the scores
 
-In a fresh run open **Quality audit → Evaluation scorecard**. Download **Scorecard · JSON**
-or inspect `audit.scorecard` in `review_summary.json`. Each of the following views has
+In a fresh run open **Quality audit → Evaluation scorecard** or inspect
+`audit.scorecard` in `review_summary.json`. Each of the following views has
 a separate purpose.
 
 | View | Interpretation |

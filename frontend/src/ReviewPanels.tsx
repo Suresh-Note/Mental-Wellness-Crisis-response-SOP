@@ -7,11 +7,9 @@ import {
   ArrowRight,
   ExternalLink,
   FileCheck,
-  FileText,
   Download,
   FileJson,
   ChevronRight,
-  CheckCircle2,
 } from 'lucide-react'
 import { Button } from '@/components/ui/button'
 import { ScorecardPanel } from './Scorecard'
@@ -1262,57 +1260,30 @@ export function Evidence({ data }: { data: Report }) {
 }
 
 export function Downloads({ id, chapterCount, scorecard }: { id: string; chapterCount?: number; scorecard?: boolean }) {
-  const [scope, selectScope] = useState('')
-  const reports = [
-    { name: 'sop_manual.pdf', label: 'SOP · PDF', icon: FileCheck },
-    { name: 'sop_manual.md', label: 'SOP · Markdown', icon: FileText },
-    ...(chapterCount ? [{
-      name: 'sop_manual.json',
-      label: `SOP · JSON (${chapterCount} chapters)`,
-      icon: FileJson,
-    }] : []),
-    { name: 'evidence_report.md', label: 'Evidence · Markdown', icon: CheckCircle2 },
-    { name: 'references.md', label: 'References · Markdown', icon: FileText },
-    ...(scorecard ? [{ name: 'scorecard.json', label: 'Scorecard · JSON', icon: FileJson }] : []),
-    { name: 'review_summary.json', label: 'Run log · JSON', icon: FileJson },
-  ]
+  const canExportAudit = scorecard && chapterCount === 12
+  const reports = `/api/runs/${id}/reports`
   return (
     <details className="panel downloads">
       <summary>
         <Download size={16} />
         Export reports
       </summary>
-      <div className="flex flex-wrap gap-2 pt-4">
-        {reports.map(({ name, label, icon: Icon }) => (
-          <Button key={name} variant="outline" asChild>
-            <a href={'/api/runs/' + id + '/reports/' + name} download={name}>
-              <Icon />
-              {label}
-            </a>
-          </Button>
-        ))}
-      </div>
-      {scorecard && chapterCount === 12 && (
-        <div className="mt-5 flex flex-wrap items-center gap-3 border-t pt-4">
-          <div className="min-w-64 flex-1">
-            <h3>Independent SOP audit</h3>
-            <p className="hint">Includes chapter text, sources and scoring rules. Hides scores, writer names and the original question. Only share fictional material approved for external review.</p>
-          </div>
-          <select className="rounded-lg border bg-white p-2 text-sm" aria-label="Independent audit scope"
-            value={scope} onChange={e => selectScope(e.target.value)}>
-            <option value="">All 12 chapters</option>
-            {Array.from({ length: 12 }, (_, i) => {
-              const key = 'CH-' + String(i + 1).padStart(2, '0')
-              return <option key={key} value={key}>{key} only</option>
-            })}
-          </select>
+      <div className="flex flex-wrap items-center gap-3 pt-4">
+        <Button variant="outline" asChild>
+          <a href={`${reports}/sop_manual.pdf`} download="sop_manual.pdf">
+            <FileCheck /> SOP · PDF
+          </a>
+        </Button>
+        {canExportAudit && (
           <Button asChild>
-            <a href={'/api/runs/' + id + '/reports/independent_audit.json' + (scope ? '?chapter=' + scope : '')}
-              download={'independent_audit' + (scope ? '_' + scope : '') + '.json'}>
-              <FileJson /> Audit JSON · No scores
+            <a href={`${reports}/independent_audit.json`} download="independent_audit.json">
+              <FileJson /> Audit JSON · 12 chapters · No scores
             </a>
           </Button>
-        </div>
+        )}
+      </div>
+      {canExportAudit && (
+        <p className="hint pt-3">The JSON includes sources and scoring rules for independent review. It omits scores, writer names and the original question. Share only approved fictional material.</p>
       )}
     </details>
   )
